@@ -4,7 +4,7 @@ import MyFinanceCore
 
 @main
 struct MyFinanceApp: App {
-    @State private var settings = AppSettings()
+    @State private var settings: AppSettings
     @State private var lock = AppLockController()
     @Environment(\.scenePhase) private var scenePhase
     private let container: ModelContainer
@@ -12,9 +12,30 @@ struct MyFinanceApp: App {
     @State private var loadError: String?
 
     init() {
+        #if DEBUG
+        if let demo = DemoMode.current {
+            // Screenshot mode: in-memory sample data, never the real database.
+            container = demo.container
+            _settings = State(initialValue: demo.settings)
+            let store = LedgerStore(context: demo.container.mainContext)
+            demo.seed(store)
+            _store = State(initialValue: store)
+            return
+        }
+        #endif
         let container = Self.makeContainer()
         self.container = container
+        _settings = State(initialValue: AppSettings())
         _store = State(initialValue: LedgerStore(context: container.mainContext))
+    }
+
+    private var rootView: RootView {
+        #if DEBUG
+        if let demo = DemoMode.current {
+            return RootView(initialTab: demo.tab, initialMore: demo.moreDestination, initialQuickAdd: demo.quickAdd)
+        }
+        #endif
+        return RootView()
     }
 
     var body: some Scene {
@@ -25,7 +46,7 @@ struct MyFinanceApp: App {
                     EmptyStateView(systemImage: "exclamationmark.triangle", titleKey: "Database could not be opened",
                                    messageKey: loadError)
                 } else if settings.hasCompletedOnboarding {
-                    RootView()
+                    rootView
                         .overlay { if lock.isLocked { LockScreenView().transition(.opacity) } }
                         .simultaneousGesture(TapGesture().onEnded { lock.recordInteraction() })
                 } else if settings.hasSeenWelcome {

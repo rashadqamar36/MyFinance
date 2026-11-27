@@ -102,8 +102,15 @@ enum QuickAddAction: String, CaseIterable, Identifiable {
 struct RootView: View {
     @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.tr) private var tr
-    @State private var selectedTab: MainTab = .dashboard
+    @State private var selectedTab: MainTab
     @State private var quickAdd: QuickAddAction?
+    @State private var morePath: [MoreDestination]
+
+    init(initialTab: MainTab = .dashboard, initialMore: MoreDestination? = nil, initialQuickAdd: QuickAddAction? = nil) {
+        _selectedTab = State(initialValue: initialTab)
+        _morePath = State(initialValue: initialMore.map { [$0] } ?? [])
+        _quickAdd = State(initialValue: initialQuickAdd)
+    }
 
     var body: some View {
         Group {
@@ -122,7 +129,7 @@ struct RootView: View {
         ZStack(alignment: .bottomTrailing) {
             TabView(selection: $selectedTab) {
                 ForEach(MainTab.allCases) { tab in
-                    NavigationStack { screen(for: tab) }
+                    stack(for: tab)
                         .tabItem { Label(tr(tab.titleKey), systemImage: tab.systemImage) }
                         .tag(tab)
                 }
@@ -142,12 +149,21 @@ struct RootView: View {
             }
             .navigationTitle("MyFinance")
         } detail: {
-            NavigationStack { screen(for: selectedTab) }
+            stack(for: selectedTab)
                 .toolbar {
                     ToolbarItem(placement: .primaryAction) {
                         QuickAddMenu(selection: $quickAdd)
                     }
                 }
+        }
+    }
+
+    @ViewBuilder
+    private func stack(for tab: MainTab) -> some View {
+        if tab == .more {
+            NavigationStack(path: $morePath) { screen(for: tab) }
+        } else {
+            NavigationStack { screen(for: tab) }
         }
     }
 

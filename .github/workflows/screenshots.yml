@@ -1,0 +1,80 @@
+name: Screenshots
+
+# Runs the Debug build in an iPhone simulator with sample data (DemoMode.swift)
+# and uploads PNG screenshots in English/Urdu, light/dark.
+on:
+  workflow_dispatch:
+
+jobs:
+  iphone:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Generate Xcode project
+        run: brew install xcodegen && xcodegen generate && xcodebuild -version
+
+      - name: Pick an iPhone simulator
+        id: sim
+        run: |
+          set -e
+          pick() { xcrun simctl list devices available -j | python3 -c '
+          import json,sys
+          d=json.load(sys.stdin)["devices"]
+          c=[(r,x) for r,l in d.items() if "iOS" in r for x in l if x["name"].startswith("iPhone")]
+          c.sort(key=lambda t:(t[0],"Pro" in t[1]["name"] and "Max" not in t[1]["name"]),reverse=True)
+          print(c[0][1]["udid"] if c else "")'; }
+          UDID=$(pick)
+          if [ -z "$UDID" ]; then
+            echo "No iPhone simulator found; downloading the iOS platform"
+            xcodebuild -downloadPlatform iOS
+            UDID=$(pick)
+          fi
+          if [ -z "$UDID" ]; then
+            RUNTIME=$(xcrun simctl list runtimes -j | python3 -c 'import json,sys; r=[x for x in json.load(sys.stdin)["runtimes"] if x["platform"]=="iOS" and x["isAvailable"]]; print(r[-1]["identifier"])')
+            UDID=$(xcrun simctl create "iPhone Shots" com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro "$RUNTIME")
+          fi
+          xcrun simctl list devices | grep "$UDID"
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+
+      - name: Build for the simulator
+        run: |
+          set -o pipefail
+          xcodebuild build -project MyFinance.xcodeproj -scheme MyFinance -configuration Debug \
+            -destination "id=${{ steps.sim.outputs.udid }}" -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO | tee build.log | grep -E "error:|BUILD" || true
+          grep -q "BUILD SUCCEEDED" build.log
+
+      - name: Capture screens
+        run: |
+          set -e
+          UDID=${{ steps.sim.outputs.udid }}
+          APP=$(find build/Build/Products -maxdepth 2 -name "MyFinance.app" -path "*iphonesimulator*" | head -1)
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
+          xcrun simctl install "$UDID" "$APP"
+          BUNDLE=com.myfinance.app
+          mkdir -p shots
+          # Warm-up launch so the first real shot is not taken during first-run setup.
+          xcrun simctl launch "$UDID" $BUNDLE -demoScreen dashboard; sleep 12; xcrun simctl terminate "$UDID" $BUNDLE || true
+          for lang in en ur; do
+            for theme in light dark; do
+              if [ "$theme" = dark ]; then xcrun simctl ui "$UDID" appearance dark; else xcrun simctl ui "$UDID" appearance light; fi
+              for screen in welcome dashboard transactions accounts cards entry more settings; do
+                xcrun simctl launch "$UDID" $BUNDLE -demoScreen $screen -demoLanguage $lang -demoTheme $theme
+                sleep 6
+                xcrun simctl io "$UDID" screenshot "shots/${lang}-${theme}-${screen}.png"
+                xcrun simctl terminate "$UDID" $BUNDLE || true
+                sleep 1
+              done
+            done
+          done
+          ls -la shots
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: shots/
