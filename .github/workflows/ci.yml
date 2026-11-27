@@ -1,15 +1,27 @@
 name: CI
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 jobs:
   engine-linux:
     runs-on: ubuntu-latest
     container: swift:6.1-noble
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: swift test
   app-macos:
     runs-on: macos-15
     steps:
-      - uses: actions/checkout@v4
-      - run: brew install xcodegen && xcodegen generate
-      - run: xcodebuild test -project MyFinance.xcodeproj -scheme MyFinance -destination 'platform=iOS Simulator,name=iPhone 16' CODE_SIGNING_ALLOWED=NO
+      - uses: actions/checkout@v5
+      - name: Generate Xcode project
+        run: brew install xcodegen && xcodegen generate && xcodebuild -version
+      - name: Build for iOS (simulator)
+        run: |
+          set -o pipefail
+          xcodebuild build -project MyFinance.xcodeproj -scheme MyFinance \
+            -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO | tee ios-build.log | grep -E "error:|warning:|BUILD" || true
+          grep -q "BUILD SUCCEEDED" ios-build.log
+      - name: Build and test on macOS
+        run: |
+          set -o pipefail
+          xcodebuild test -project MyFinance.xcodeproj -scheme MyFinance \
+            -destination 'platform=macOS' CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO | tee mac-test.log | grep -E "error:|warning:|Test Case .* failed|Executed|TEST" || true
+          grep -q "TEST SUCCEEDED" mac-test.log
