@@ -20,6 +20,7 @@ jobs:
             -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO | tee ios-build.log | grep -E "error:|warning:|BUILD" || true
           grep -q "BUILD SUCCEEDED" ios-build.log
       - name: Build and test on macOS
+        if: always()
         run: |
           set -o pipefail
           xcodebuild test -project MyFinance.xcodeproj -scheme MyFinance \

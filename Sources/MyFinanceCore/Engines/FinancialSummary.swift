@@ -5,6 +5,7 @@ public struct IncomeExpenseSummary: Equatable, Sendable {
     public var income: Money
     public var expenses: Money
     public var net: Money { income - expenses }
+    public init(income: Money, expenses: Money) { self.income = income; self.expenses = expenses }
 }
 
 /// One row of a category breakdown.
@@ -13,6 +14,7 @@ public struct CategoryTotal: Equatable, Sendable, Identifiable {
     public var categoryID: UUID
     public var name: String
     public var amount: Money
+    public init(categoryID: UUID, name: String, amount: Money) { self.categoryID = categoryID; self.name = name; self.amount = amount }
 }
 
 /// Net worth at a point in time (Part 15).
@@ -22,6 +24,9 @@ public struct NetWorth: Equatable, Sendable {
     public var netWorth: Money { assets - liabilities }
     public var assetsByKind: [AccountKind: Money]
     public var liabilitiesByKind: [AccountKind: Money]
+    public init(assets: Money, liabilities: Money, assetsByKind: [AccountKind: Money], liabilitiesByKind: [AccountKind: Money]) {
+        self.assets = assets; self.liabilities = liabilities; self.assetsByKind = assetsByKind; self.liabilitiesByKind = liabilitiesByKind
+    }
 }
 
 /// Outcome of comparing a recorded balance with the real bank balance (Part 6).
@@ -31,12 +36,14 @@ public struct Reconciliation: Equatable, Sendable {
     /// Positive when the bank shows more than the app.
     public var difference: Money { actual - recorded }
     public var isReconciled: Bool { difference.isZero }
+    public init(recorded: Money, actual: Money) { self.recorded = recorded; self.actual = actual }
 }
 
 /// Credit card position (Part 7). Derived only from the card's ledger account.
 public struct CreditCardPosition: Equatable, Sendable {
     public var outstanding: Money
     public var limit: Money
+    public init(outstanding: Money, limit: Money) { self.outstanding = outstanding; self.limit = limit }
     /// Can be negative when the card is over its limit.
     public var availableCredit: Money { limit - outstanding }
     /// Utilisation as a percentage with two decimals, or nil when there is no limit.
