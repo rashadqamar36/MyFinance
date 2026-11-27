@@ -47,6 +47,10 @@ targets:
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
+        # The app binary lives in a different place in a macOS bundle.
+        "TEST_HOST[sdk=macosx*]": "$(BUILT_PRODUCTS_DIR)/MyFinance.app/Contents/MacOS/MyFinance"
+        "TEST_HOST[sdk=iphone*]": "$(BUILT_PRODUCTS_DIR)/MyFinance.app/MyFinance"
+        BUNDLE_LOADER: "$(TEST_HOST)"
 schemes:
   MyFinance:
     build:
