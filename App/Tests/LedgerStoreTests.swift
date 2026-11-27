@@ -79,7 +79,9 @@ final class LedgerStoreTests: XCTestCase {
     }
 
     func testAttachmentAddAndRemove() throws {
-        let (store, _) = try makeStore()
+        // Keep the container alive: a ModelContext crashes if its container is released.
+        let (store, container) = try makeStore()
+        defer { withExtendedLifetime(container) {} }
         let root = FileManager.default.temporaryDirectory.appending(path: "att-\(UUID().uuidString)")
         let attachments = AttachmentStore(context: store.modelContext, root: root)
         let txID = UUID()
