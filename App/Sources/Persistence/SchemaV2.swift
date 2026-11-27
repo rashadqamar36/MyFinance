@@ -41,5 +41,5 @@ typealias AttachmentRecord = SchemaV2.AttachmentRecord
 
 /// The schema the app currently uses.
 enum CurrentSchema {
-    static let version: any VersionedSchema.Type = SchemaV2.self
+    static let version: any VersionedSchema.Type = SchemaV3.self
 }

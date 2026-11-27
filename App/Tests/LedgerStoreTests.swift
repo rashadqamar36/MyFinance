@@ -8,7 +8,7 @@ import MyFinanceCore
 @MainActor
 final class LedgerStoreTests: XCTestCase {
     func makeStore() throws -> (LedgerStore, ModelContainer) {
-        let schema = Schema(versionedSchema: SchemaV2.self)
+        let schema = Schema(versionedSchema: SchemaV3.self)
         let config = ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)
         let container = try ModelContainer(for: schema, migrationPlan: MyFinanceMigrationPlan.self, configurations: [config])
         let store = LedgerStore(context: container.mainContext)
@@ -70,7 +70,7 @@ final class LedgerStoreTests: XCTestCase {
             container.mainContext.insert(AccountRecord(id: bankID, name: "HBL", kindRaw: "currentBank"))
             try container.mainContext.save()
         }
-        let v2 = Schema(versionedSchema: SchemaV2.self)
+        let v2 = Schema(versionedSchema: SchemaV3.self)
         let migrated = try ModelContainer(for: v2, migrationPlan: MyFinanceMigrationPlan.self,
                                           configurations: [ModelConfiguration(schema: v2, url: url)])
         let accounts = try migrated.mainContext.fetch(FetchDescriptor<AccountRecord>())

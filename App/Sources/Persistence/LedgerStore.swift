@@ -17,6 +17,9 @@ final class LedgerStore {
     var modelContext: ModelContext { context }
     private(set) var ledger = Ledger()
     private(set) var lastError: String?
+    /// Card details keyed by the card's ledger account ID (Phase 4).
+    private(set) var cardProfiles: [UUID: CreditCardProfile] = [:]
+    private(set) var installmentPlans: [InstallmentPlan] = []
 
     var summary: FinancialSummary { FinancialSummary(ledger: ledger) }
 
@@ -33,6 +36,7 @@ final class LedgerStore {
         let accounts = try context.fetch(FetchDescriptor<AccountRecord>()).map(Self.account(from:))
         let transactions = try context.fetch(FetchDescriptor<TransactionRecord>()).compactMap(Self.transaction(from:))
         ledger = Ledger(accounts: Self.dedupe(accounts), transactions: Self.dedupe(transactions))
+        loadCards()
     }
 
     private func seedDefaultsIfNeeded() throws {
@@ -106,6 +110,55 @@ final class LedgerStore {
         context.delete(record)
         try AttachmentStore(context: context).removeAll(for: transactionID)
         try commit(working)
+    }
+
+    // MARK: Credit cards and installment plans
+
+    private func loadCards() {
+        let cards = (try? context.fetch(FetchDescriptor<CreditCardRecord>())) ?? []
+        cardProfiles = Dictionary(cards.map { ($0.cardAccountID, $0.profile) }, uniquingKeysWith: { a, _ in a })
+        installmentPlans = ((try? context.fetch(FetchDescriptor<InstallmentPlanRecord>())) ?? []).map(\.plan)
+            .sorted { $0.firstDueDate < $1.firstDueDate }
+    }
+
+    /// Creates a card: its ledger account, any amount already owed (as an opening
+    /// balance, not an expense) and its details.
+    func addCard(name: String, profile: CreditCardProfile, owedNow: Money) throws {
+        try profile.validate()
+        try addAccount(LedgerAccount(id: profile.cardAccountID, name: name, kind: .creditCard), bankName: profile.bankName,
+                       colorHex: profile.colorHex, iconName: "creditcard.fill", openingBalance: owedNow, openingDate: Date())
+        try saveCardProfile(profile)
+    }
+
+    /// Adds or updates card details for an existing card account.
+    func saveCardProfile(_ profile: CreditCardProfile) throws {
+        try profile.validate()
+        guard ledger.accounts[profile.cardAccountID]?.kind == .creditCard else { throw LedgerError.unknownAccount(profile.cardAccountID) }
+        let id = profile.cardAccountID
+        let record = try context.fetch(FetchDescriptor<CreditCardRecord>(predicate: #Predicate { $0.cardAccountID == id })).first
+            ?? { let r = CreditCardRecord(cardAccountID: id); context.insert(r); return r }()
+        record.apply(profile)
+        try context.save()
+        cardProfiles[id] = profile
+    }
+
+    /// Saves a plan. When `recordPurchaseIn` is set, the purchase is also posted
+    /// to the card as an expense in that category (only once, when the plan is created).
+    func saveInstallmentPlan(_ plan: InstallmentPlan, recordPurchaseIn categoryID: UUID? = nil, purchaseDate: Date = Date()) throws {
+        try plan.validate()
+        var plan = plan
+        if let categoryID, plan.purchaseTransactionID == nil {
+            let tx = try ledger.factory.expense(TransactionDetails(date: purchaseDate, description: plan.title),
+                                                from: plan.cardAccountID, lines: [CategoryLine(categoryID: categoryID, amount: plan.purchaseAmount)])
+            try post(tx)
+            plan.purchaseTransactionID = tx.id
+        }
+        let id = plan.id
+        let record = try context.fetch(FetchDescriptor<InstallmentPlanRecord>(predicate: #Predicate { $0.id == id })).first
+            ?? { let r = InstallmentPlanRecord(id: id); context.insert(r); return r }()
+        record.apply(plan)
+        try context.save()
+        loadCards()
     }
 
     // MARK: Account details

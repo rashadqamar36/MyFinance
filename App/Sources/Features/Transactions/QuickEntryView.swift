@@ -45,6 +45,15 @@ struct QuickEntryView: View {
         isEditing = true
     }
 
+    /// A new transaction with some fields already filled in (e.g. "Pay card", "Pay installment").
+    init(prefilled draft: TransactionDraft) {
+        _draft = State(initialValue: draft)
+        _expression = State(initialValue: draft.amount.isZero ? "" : Self.plain(draft.amount))
+        _useSplit = State(initialValue: false)
+        _tagText = State(initialValue: "")
+        isEditing = false
+    }
+
     init(action: QuickAddAction) {
         switch action {
         case .income: self.init(kind: .income)
@@ -105,7 +114,7 @@ struct QuickEntryView: View {
                     Button(tr("Review")) { review() }.accessibilityIdentifier("reviewButton")
                 }
             }
-            .onChange(of: draft.kind) { _, _ in resetForKind() }
+            .onChange(of: draft.kind) { old, new in if old != new { resetForKind() } }
             .sheet(isPresented: $showConfirmation) {
                 ConfirmationView(confirmation: TransactionConfirmation(draft: prepared(), ledger: store.ledger),
                                  attachmentCount: pendingFiles.count, onEdit: { showConfirmation = false }, onConfirm: save)

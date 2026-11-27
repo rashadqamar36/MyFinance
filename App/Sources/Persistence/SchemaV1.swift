@@ -99,8 +99,10 @@ typealias PostingRecord = SchemaV1.PostingRecord
 
 /// Ordered list of schema versions and how to move between them.
 enum MyFinanceMigrationPlan: SchemaMigrationPlan {
-    static var schemas: [any VersionedSchema.Type] { [SchemaV1.self, SchemaV2.self] }
+    static var schemas: [any VersionedSchema.Type] { [SchemaV1.self, SchemaV2.self, SchemaV3.self] }
     /// V1 → V2 only adds the Attachment entity.
     static let v1ToV2 = MigrationStage.lightweight(fromVersion: SchemaV1.self, toVersion: SchemaV2.self)
-    static var stages: [MigrationStage] { [v1ToV2] }
+    /// V2 → V3 only adds credit card details and installment plans.
+    static let v2ToV3 = MigrationStage.lightweight(fromVersion: SchemaV2.self, toVersion: SchemaV3.self)
+    static var stages: [MigrationStage] { [v1ToV2, v2ToV3] }
 }

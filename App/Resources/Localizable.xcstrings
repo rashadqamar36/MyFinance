@@ -1,6 +1,46 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "%@ is due on %@.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ کی آخری تاریخ %@ ہے۔"
+          }
+        }
+      }
+    },
+    "%d installments are past their due date.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d اقساط کی آخری تاریخ گزر چکی ہے۔"
+          }
+        }
+      }
+    },
+    "%d missed": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d رہ گئیں"
+          }
+        }
+      }
+    },
+    "%d of %d paid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d از %d ادا شدہ"
+          }
+        }
+      }
+    },
     "%d results": {
       "localizations": {
         "ur": {
@@ -91,6 +131,16 @@
         }
       }
     },
+    "Active": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فعال"
+          }
+        }
+      }
+    },
     "Actual bank balance": {
       "localizations": {
         "ur": {
@@ -127,6 +177,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "بینک اکاؤنٹس شامل کریں"
+          }
+        }
+      }
+    },
+    "Add Card": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کارڈ شامل کریں"
           }
         }
       }
@@ -171,12 +231,32 @@
         }
       }
     },
+    "Add a card to track its limit, statements, payments and installments.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حد، اسٹیٹمنٹس، ادائیگیوں اور اقساط کا حساب رکھنے کے لیے کارڈ شامل کریں۔"
+          }
+        }
+      }
+    },
     "Add an account first in the Accounts tab.": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "پہلے اکاؤنٹس ٹیب میں ایک اکاؤنٹ شامل کریں۔"
+          }
+        }
+      }
+    },
+    "Add card details": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کارڈ کی تفصیلات شامل کریں"
           }
         }
       }
@@ -197,6 +277,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "تقسیم کی لائن شامل کریں"
+          }
+        }
+      }
+    },
+    "Add the limit and statement date to see statements, available credit and reminders.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسٹیٹمنٹس، دستیاب کریڈٹ اور یاد دہانیاں دیکھنے کے لیے حد اور اسٹیٹمنٹ کی تاریخ شامل کریں۔"
           }
         }
       }
@@ -321,6 +411,26 @@
         }
       }
     },
+    "An installment for %@ is past its due date.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ کی ایک قسط کی آخری تاریخ گزر چکی ہے۔"
+          }
+        }
+      }
+    },
+    "Annual interest rate %": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سالانہ شرح سود %"
+          }
+        }
+      }
+    },
     "Appearance": {
       "localizations": {
         "ur": {
@@ -401,6 +511,16 @@
         }
       }
     },
+    "Available credit": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دستیاب کریڈٹ"
+          }
+        }
+      }
+    },
     "Back": {
       "localizations": {
         "ur": {
@@ -471,12 +591,42 @@
         }
       }
     },
+    "Bank settlement charge": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بینک سیٹلمنٹ چارج"
+          }
+        }
+      }
+    },
+    "Bank settlement charge %": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بینک سیٹلمنٹ چارج %"
+          }
+        }
+      }
+    },
     "Biometric unlock is not available on this device.": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "اس آلے پر بایومیٹرک لاک دستیاب نہیں۔"
+          }
+        }
+      }
+    },
+    "Blocked": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بلاک"
           }
         }
       }
@@ -537,6 +687,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "جس کارڈ کی ادائیگی"
+          }
+        }
+      }
+    },
+    "Card color": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کارڈ کا رنگ"
+          }
+        }
+      }
+    },
+    "Card name": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کارڈ کا نام"
+          }
+        }
+      }
+    },
+    "Card status": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کارڈ کی حیثیت"
+          }
+        }
+      }
+    },
+    "Card type": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کارڈ کی قسم"
           }
         }
       }
@@ -611,6 +801,16 @@
         }
       }
     },
+    "Charges": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چارجز"
+          }
+        }
+      }
+    },
     "Choose": {
       "localizations": {
         "ur": {
@@ -637,6 +837,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "4 سے 6 ہندسوں کا پن چنیں۔ یہ آپ کے مالی ریکارڈ کی حفاظت کرتا ہے اور صرف اس آلے پر محفوظ ہیش کی صورت میں رکھا جاتا ہے۔"
+          }
+        }
+      }
+    },
+    "Choose a category for the purchase.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خریداری کا زمرہ منتخب کریں۔"
           }
         }
       }
@@ -697,6 +907,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "بند کریں"
+          }
+        }
+      }
+    },
+    "Close plan": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پلان بند کریں"
+          }
+        }
+      }
+    },
+    "Closed": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بند"
           }
         }
       }
@@ -791,6 +1021,16 @@
         }
       }
     },
+    "Credit": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کریڈٹ"
+          }
+        }
+      }
+    },
     "Credit Card": {
       "localizations": {
         "ur": {
@@ -841,6 +1081,26 @@
         }
       }
     },
+    "Credit card payment due": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کریڈٹ کارڈ کی ادائیگی واجب"
+          }
+        }
+      }
+    },
+    "Credit limit": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کریڈٹ کی حد"
+          }
+        }
+      }
+    },
     "Current Bank Account": {
       "localizations": {
         "ur": {
@@ -857,6 +1117,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "موجودہ بیلنس"
+          }
+        }
+      }
+    },
+    "Current cycle (not yet billed)": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "موجودہ سائیکل (ابھی بل نہیں ہوا)"
           }
         }
       }
@@ -1051,6 +1321,16 @@
         }
       }
     },
+    "Early settlement estimate": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قبل از وقت ادائیگی کا اندازہ"
+          }
+        }
+      }
+    },
     "Edit": {
       "localizations": {
         "ur": {
@@ -1071,12 +1351,32 @@
         }
       }
     },
+    "Edit Card": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کارڈ میں ترمیم"
+          }
+        }
+      }
+    },
     "Edit Transaction": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "لین دین میں ترمیم"
+          }
+        }
+      }
+    },
+    "Edit card": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کارڈ میں ترمیم"
           }
         }
       }
@@ -1141,12 +1441,42 @@
         }
       }
     },
+    "Enter exactly four digits, or leave it empty.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بالکل چار ہندسے لکھیں، یا خالی چھوڑ دیں۔"
+          }
+        }
+      }
+    },
     "Enter the amount as a number, for example 25,000.": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "رقم ہندسوں میں لکھیں، مثلاً 25,000۔"
+          }
+        }
+      }
+    },
+    "Enter the credit limit as a number.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کریڈٹ کی حد ہندسوں میں لکھیں۔"
+          }
+        }
+      }
+    },
+    "Enter the purchase amount.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خریداری کی رقم درج کریں۔"
           }
         }
       }
@@ -1177,6 +1507,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "تفریح"
+          }
+        }
+      }
+    },
+    "Estimated settlement amount": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اندازاً سیٹلمنٹ رقم"
           }
         }
       }
@@ -1217,6 +1557,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "فیس"
+          }
+        }
+      }
+    },
+    "Fees paid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ادا شدہ فیس"
           }
         }
       }
@@ -1287,6 +1637,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "مکمل کریں"
+          }
+        }
+      }
+    },
+    "First installment due": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پہلی قسط کی تاریخ"
+          }
+        }
+      }
+    },
+    "Fixed bank charge": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بینک کا مقررہ چارج"
+          }
+        }
+      }
+    },
+    "Flat rate": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فلیٹ ریٹ"
           }
         }
       }
@@ -1421,6 +1801,56 @@
         }
       }
     },
+    "Installment due": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قسط واجب"
+          }
+        }
+      }
+    },
+    "Installment plan": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قسطوں کا پلان"
+          }
+        }
+      }
+    },
+    "Installment plans": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قسطوں کے پلان"
+          }
+        }
+      }
+    },
+    "Installments": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقساط"
+          }
+        }
+      }
+    },
+    "Installments already due but unpaid are included with their interest and fees.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "واجب مگر غیر ادا شدہ اقساط ان کے سود اور فیس سمیت شامل ہیں۔"
+          }
+        }
+      }
+    },
     "Interest": {
       "localizations": {
         "ur": {
@@ -1467,6 +1897,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "سود اور فیس آمدنی یا خرچ میں درج ہوتے ہیں۔ اصل رقم صرف واجب الادا رقم بدلتی ہے۔"
+          }
+        }
+      }
+    },
+    "Interest for installments not yet due is not charged when you settle early.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قبل از وقت ادائیگی پر آئندہ اقساط کا سود شامل نہیں کیا گیا۔"
+          }
+        }
+      }
+    },
+    "Interest paid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ادا شدہ سود"
+          }
+        }
+      }
+    },
+    "Interest you would avoid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سود جو بچ جائے گا"
+          }
+        }
+      }
+    },
+    "Interest-free (0%)": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بلا سود (0%)"
           }
         }
       }
@@ -1541,6 +2011,26 @@
         }
       }
     },
+    "Last four digits": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آخری چار ہندسے"
+          }
+        }
+      }
+    },
+    "Latest statement": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تازہ ترین اسٹیٹمنٹ"
+          }
+        }
+      }
+    },
     "Lent to": {
       "localizations": {
         "ur": {
@@ -1557,6 +2047,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "لائٹ"
+          }
+        }
+      }
+    },
+    "Limit and billing": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حد اور بلنگ"
           }
         }
       }
@@ -1651,6 +2151,56 @@
         }
       }
     },
+    "Minimum paid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کم از کم ادا"
+          }
+        }
+      }
+    },
+    "Minimum payment": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کم از کم ادائیگی"
+          }
+        }
+      }
+    },
+    "Minimum payment %": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کم از کم ادائیگی %"
+          }
+        }
+      }
+    },
+    "Minimum payment at least": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کم از کم ادائیگی کی حد"
+          }
+        }
+      }
+    },
+    "Missed installment": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قسط رہ گئی"
+          }
+        }
+      }
+    },
     "Mobile": {
       "localizations": {
         "ur": {
@@ -1687,6 +2237,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ماہانہ بجٹ"
+          }
+        }
+      }
+    },
+    "Monthly installment": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماہانہ قسط"
           }
         }
       }
@@ -1761,12 +2321,42 @@
         }
       }
     },
+    "New charges": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نئے چارجز"
+          }
+        }
+      }
+    },
+    "New installment plan": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نیا قسطوں کا پلان"
+          }
+        }
+      }
+    },
     "New person's name": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "نئے شخص کا نام"
+          }
+        }
+      }
+    },
+    "Next statement": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اگلی اسٹیٹمنٹ"
           }
         }
       }
@@ -1787,6 +2377,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "کوئی منسلکہ نہیں"
+          }
+        }
+      }
+    },
+    "No credit cards yet": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابھی کوئی کریڈٹ کارڈ نہیں"
+          }
+        }
+      }
+    },
+    "No payments yet": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابھی کوئی ادائیگی نہیں"
+          }
+        }
+      }
+    },
+    "No spending this month": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اس مہینے کوئی خرچ نہیں"
           }
         }
       }
@@ -1831,6 +2451,16 @@
         }
       }
     },
+    "Nothing due": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کچھ واجب نہیں"
+          }
+        }
+      }
+    },
     "Notifications": {
       "localizations": {
         "ur": {
@@ -1847,6 +2477,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "نمبر فارمیٹنگ"
+          }
+        }
+      }
+    },
+    "Number of installments": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقساط کی تعداد"
           }
         }
       }
@@ -1961,12 +2601,72 @@
         }
       }
     },
+    "Outstanding": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "واجب الادا"
+          }
+        }
+      }
+    },
+    "Outstanding principal": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "باقی اصل رقم"
+          }
+        }
+      }
+    },
+    "Overdue": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاریخ گزر چکی"
+          }
+        }
+      }
+    },
+    "Overdue fees": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "واجب فیس"
+          }
+        }
+      }
+    },
+    "Overdue interest": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "واجب سود"
+          }
+        }
+      }
+    },
     "PIN": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "پن"
+          }
+        }
+      }
+    },
+    "Paid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ادا شدہ"
           }
         }
       }
@@ -1981,6 +2681,16 @@
         }
       }
     },
+    "Paid since statement": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسٹیٹمنٹ کے بعد ادا شدہ"
+          }
+        }
+      }
+    },
     "Paid towards": {
       "localizations": {
         "ur": {
@@ -1991,12 +2701,82 @@
         }
       }
     },
+    "Partly paid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جزوی ادا"
+          }
+        }
+      }
+    },
+    "Pay card": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کارڈ کی ادائیگی کریں"
+          }
+        }
+      }
+    },
+    "Pay installment %d": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قسط %d ادا کریں"
+          }
+        }
+      }
+    },
+    "Payment due (days after statement)": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ادائیگی کی مہلت (اسٹیٹمنٹ کے بعد دن)"
+          }
+        }
+      }
+    },
+    "Payment due date": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ادائیگی کی آخری تاریخ"
+          }
+        }
+      }
+    },
+    "Payment history": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ادائیگیوں کی تاریخ"
+          }
+        }
+      }
+    },
     "Payment method": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "ادائیگی کا طریقہ"
+          }
+        }
+      }
+    },
+    "Payments and credits": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ادائیگیاں اور کریڈٹ"
           }
         }
       }
@@ -2051,12 +2831,32 @@
         }
       }
     },
+    "Previous balance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پچھلا بیلنس"
+          }
+        }
+      }
+    },
     "Principal": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "اصل رقم"
+          }
+        }
+      }
+    },
+    "Principal paid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ادا شدہ اصل رقم"
           }
         }
       }
@@ -2077,6 +2877,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "پروسیسنگ / تاخیر فیس"
+          }
+        }
+      }
+    },
+    "Processing fee": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پروسیسنگ فیس"
+          }
+        }
+      }
+    },
+    "Purchase amount": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خریداری کی رقم"
           }
         }
       }
@@ -2111,6 +2931,16 @@
         }
       }
     },
+    "Record the purchase on this card now": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یہ خریداری ابھی اس کارڈ پر درج کریں"
+          }
+        }
+      }
+    },
     "Recorded in MyFinance": {
       "localizations": {
         "ur": {
@@ -2127,6 +2957,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "بار بار ہونے والے لین دین"
+          }
+        }
+      }
+    },
+    "Reducing balance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گھٹتا ہوا بیلنس"
           }
         }
       }
@@ -2157,6 +2997,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "کرایے کی آمدنی"
+          }
+        }
+      }
+    },
+    "Reopen plan": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پلان دوبارہ کھولیں"
           }
         }
       }
@@ -2301,6 +3151,16 @@
         }
       }
     },
+    "Schedule": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شیڈول"
+          }
+        }
+      }
+    },
     "Scheduled for development phase %d.": {
       "localizations": {
         "ur": {
@@ -2381,6 +3241,16 @@
         }
       }
     },
+    "Spending this month": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اس مہینے کے اخراجات"
+          }
+        }
+      }
+    },
     "Split between categories": {
       "localizations": {
         "ur": {
@@ -2441,6 +3311,36 @@
         }
       }
     },
+    "Statement balance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسٹیٹمنٹ بیلنس"
+          }
+        }
+      }
+    },
+    "Statement date": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسٹیٹمنٹ کی تاریخ"
+          }
+        }
+      }
+    },
+    "Statements": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسٹیٹمنٹس"
+          }
+        }
+      }
+    },
     "Status": {
       "localizations": {
         "ur": {
@@ -2457,6 +3357,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "مرحلہ %d از %d"
+          }
+        }
+      }
+    },
+    "Still due": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابھی واجب"
           }
         }
       }
@@ -2507,6 +3417,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "فائل 25 ایم بی سے بڑی ہے۔"
+          }
+        }
+      }
+    },
+    "The purchase is counted as an expense once, on the card. Installment payments then only reduce what you owe, plus any interest and fees.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خریداری کارڈ پر صرف ایک بار خرچ شمار ہوتی ہے۔ اس کے بعد اقساط صرف واجب الادا رقم کم کرتی ہیں، سود اور فیس الگ شمار ہوتے ہیں۔"
+          }
+        }
+      }
+    },
+    "The settlement charge is the figure you entered from your bank's terms.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سیٹلمنٹ چارج وہی ہے جو آپ نے بینک کی شرائط سے درج کیا۔"
           }
         }
       }
@@ -2671,6 +3601,16 @@
         }
       }
     },
+    "Total cost": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کل لاگت"
+          }
+        }
+      }
+    },
     "Total expenses": {
       "localizations": {
         "ur": {
@@ -2687,6 +3627,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "کل آمدنی"
+          }
+        }
+      }
+    },
+    "Total interest": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کل سود"
+          }
+        }
+      }
+    },
+    "Total outstanding": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کل واجب الادا"
           }
         }
       }
@@ -2821,6 +3781,16 @@
         }
       }
     },
+    "Unpaid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غیر ادا شدہ"
+          }
+        }
+      }
+    },
     "Use digits 0 to 9 only.": {
       "localizations": {
         "ur": {
@@ -2841,6 +3811,16 @@
         }
       }
     },
+    "Utilization": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعمال"
+          }
+        }
+      }
+    },
     "Version": {
       "localizations": {
         "ur": {
@@ -2857,6 +3837,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "پانی"
+          }
+        }
+      }
+    },
+    "What was bought": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کیا خریدا گیا"
+          }
+        }
+      }
+    },
+    "What you owe today is recorded as an opening balance, not as an expense.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آج کی واجب الادا رقم ابتدائی بیلنس کے طور پر درج ہوتی ہے، خرچ کے طور پر نہیں۔"
           }
         }
       }
@@ -2887,6 +3887,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "آپ کا پیسہ، آپ کا اختیار۔"
+          }
+        }
+      }
+    },
+    "Your bank's final settlement amount may differ; confirm it with the bank before paying.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بینک کی حتمی رقم مختلف ہو سکتی ہے؛ ادائیگی سے پہلے بینک سے تصدیق کریں۔"
           }
         }
       }

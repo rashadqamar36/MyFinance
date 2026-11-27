@@ -39,7 +39,9 @@ struct MyFinanceApp: App {
             .onChange(of: scenePhase) { _, phase in
                 switch phase {
                 case .background: lock.didEnterBackground()
-                case .active: lock.willEnterForeground()
+                case .active:
+                    lock.willEnterForeground()
+                    Task { await ReminderScheduler.reschedule(store: store, language: Localizer(language: settings.language)) }
                 default: break
                 }
             }
@@ -69,7 +71,7 @@ struct MyFinanceApp: App {
     /// database file is encrypted by the OS and unreadable while the device is locked.
     /// iCloud sync is enabled in Phase 8 by switching `cloudKitDatabase` to `.private(...)`.
     static func makeContainer() -> ModelContainer {
-        let schema = Schema(versionedSchema: SchemaV2.self)
+        let schema = Schema(versionedSchema: SchemaV3.self)
         let directory = URL.applicationSupportDirectory.appending(path: "MyFinance", directoryHint: .isDirectory)
         do {
             try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)

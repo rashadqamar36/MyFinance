@@ -236,6 +236,7 @@ struct MoreView: View {
         .navigationDestination(for: MoreDestination.self) { destination in
             switch destination {
             case .settings: SettingsView()
+            case .creditCards: CreditCardsView()
             default: PhaseNoticeView(titleKey: destination.titleKey, phase: destination.phase)
             }
         }

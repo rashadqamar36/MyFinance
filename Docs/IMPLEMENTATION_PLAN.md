@@ -117,7 +117,7 @@ None outside Apple’s SDKs. Build tooling only: XcodeGen (generates the Xcode p
 | 1 Foundation | Project structure, design system, database architecture, models, navigation, currency formatter, localization; plus the full ledger engine with tests for every Part 30 rule (built first, as the spec recommends) | **Done** — engine tested; app layer awaiting first Xcode build |
 | 2 Security & onboarding | PIN, Face ID, app lock, privacy mode, 12-step setup wizard | **Done** — engine tested; app layer awaiting first Mac build |
 | 3 Accounts & transactions | Account CRUD, opening balances, Smart Quick Entry with calculator, confirmation screen, history, search and filters, attachments | **Done** — engine tested; app layer awaiting first Mac build |
-| 4 Credit cards | Card details, limits, statements, installment plans (flat and reducing balance), early settlement, reminders | |
+| 4 Credit cards | Card details, limits, statements, installment plans (flat and reducing balance), early settlement, reminders | **Done** — engine tested; app layer awaiting first Mac build |
 | 5 Financial management | Categories, budgets with rollover and thresholds, loans and lending, savings goals, recurring reminders | |
 | 6 Dashboard & analytics | Charts, customizable widgets, calendar, net worth | |
 | 7 Reports | All report types; PDF, Excel (.xlsx), CSV export | |
