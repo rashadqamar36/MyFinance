@@ -5,6 +5,8 @@ import MyFinanceCore
 @main
 struct MyFinanceApp: App {
     @State private var settings = AppSettings()
+    @State private var lock = AppLockController()
+    @Environment(\.scenePhase) private var scenePhase
     private let container: ModelContainer
     @State private var store: LedgerStore
     @State private var loadError: String?
@@ -24,10 +26,31 @@ struct MyFinanceApp: App {
                                    messageKey: loadError)
                 } else if settings.hasCompletedOnboarding {
                     RootView()
+                        .overlay { if lock.isLocked { LockScreenView().transition(.opacity) } }
+                        .simultaneousGesture(TapGesture().onEnded { lock.recordInteraction() })
+                } else if settings.hasSeenWelcome {
+                    SetupWizardView()
                 } else {
                     WelcomeView()
                 }
             }
+            // App-switcher snapshot protection.
+            .overlay { if scenePhase != .active && settings.privacy.blurInAppSwitcher { PrivacyCover() } }
+            .onChange(of: scenePhase) { _, phase in
+                switch phase {
+                case .background: lock.didEnterBackground()
+                case .active: lock.willEnterForeground()
+                default: break
+                }
+            }
+            .task {
+                // Session timeout while the app stays open.
+                while !Task.isCancelled {
+                    try? await Task.sleep(for: .seconds(15))
+                    lock.checkInactivity()
+                }
+            }
+            .environment(lock)
             .environment(settings)
             .environment(store)
             .environment(\.tr, Localizer(language: settings.language))
@@ -64,7 +87,7 @@ struct MyFinanceApp: App {
     }
 }
 
-/// Welcome screen (Part 28). The setup wizard follows in Phase 2.
+/// Welcome screen (Part 28), followed by the setup wizard.
 struct WelcomeView: View {
     @Environment(AppSettings.self) private var settings
     @Environment(\.tr) private var tr
@@ -82,7 +105,7 @@ struct WelcomeView: View {
                 .foregroundStyle(DS.Palette.textSecondary)
                 .padding(.horizontal, DS.Spacing.xl)
             Spacer()
-            Button(tr("Start")) { settings.hasCompletedOnboarding = true }
+            Button(tr("Start")) { settings.hasSeenWelcome = true }
                 .buttonStyle(PrimaryButtonStyle())
                 .padding(.horizontal, DS.Spacing.xl)
                 .accessibilityIdentifier("startButton")

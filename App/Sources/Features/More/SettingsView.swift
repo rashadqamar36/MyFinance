@@ -2,10 +2,12 @@ import SwiftUI
 import MyFinanceCore
 
 /// Phase 1 settings: language, theme, number formatting and financial year.
-/// Security, notifications, iCloud and backup sections are added in their phases.
+/// Notifications, iCloud and backup sections are added in their phases.
 struct SettingsView: View {
     @Environment(AppSettings.self) private var settings
+    @Environment(AppLockController.self) private var lock
     @Environment(\.tr) private var tr
+    @State private var showChangePIN = false
 
     private let months = Calendar(identifier: .gregorian).monthSymbols
 
@@ -60,8 +62,36 @@ struct SettingsView: View {
                     .foregroundStyle(DS.Palette.textSecondary)
             }
 
+            Section(tr("Security")) {
+                @Bindable var lock = lock
+                if lock.biometryType != .none {
+                    Toggle(tr("Face ID"), isOn: Binding(get: { lock.biometricsEnabled }, set: { newValue in
+                        Task {
+                            // Turning biometrics on or off requires proving identity first.
+                            if await lock.confirmIdentity(reason: tr("Change biometric unlock")) { lock.biometricsEnabled = newValue }
+                        }
+                    }))
+                }
+                Picker(tr("Auto-Lock"), selection: $lock.policy.autoLock) {
+                    Text(tr("Immediately")).tag(AutoLockDuration.immediately)
+                    Text(tr("After 30 seconds")).tag(AutoLockDuration.seconds30)
+                    Text(tr("After 1 minute")).tag(AutoLockDuration.minute1)
+                    Text(tr("After 5 minutes")).tag(AutoLockDuration.minutes5)
+                    Text(tr("After 15 minutes")).tag(AutoLockDuration.minutes15)
+                }
+                Button(tr("Change PIN")) {
+                    Task { if await lock.confirmIdentity(reason: tr("Change PIN")) { showChangePIN = true } }
+                }
+                Button(tr("Lock Now")) { lock.lock() }
+            }
+
             Section(tr("Privacy Mode")) {
                 Toggle(tr("Hide balances and amounts"), isOn: $settings.hidesAmounts)
+                Toggle(tr("Hide app in the app switcher"), isOn: $settings.privacy.blurInAppSwitcher)
+                Stepper(value: $settings.privacy.revealSeconds, in: 1...60) {
+                    HStack { Text(tr("Tap to reveal for")); Spacer(); Text("\(settings.privacy.revealSeconds) s") }
+                }
+                Text(tr("iOS does not allow apps to block screenshots. MyFinance hides your data in the app switcher and when amounts are hidden.")).font(.footnote).foregroundStyle(DS.Palette.textSecondary)
             }
 
             Section(tr("About MyFinance")) {
@@ -70,5 +100,37 @@ struct SettingsView: View {
             }
         }
         .navigationTitle(tr("Settings"))
+        .sheet(isPresented: $showChangePIN) { ChangePINSheet() }
+    }
+}
+
+private struct ChangePINSheet: View {
+    @Environment(AppLockController.self) private var lock
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.tr) private var tr
+    @State private var pin = ""
+    @State private var confirm = ""
+    @State private var problem: String?
+
+    var body: some View {
+        NavigationStack {
+            Form {
+                SecureField(tr("New PIN"), text: $pin)
+                SecureField(tr("Confirm PIN"), text: $confirm)
+                if let problem { Text(problem).foregroundStyle(DS.Palette.expense) }
+            }
+            .navigationTitle(tr("Change PIN"))
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) { Button(tr("Cancel")) { dismiss() } }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button(tr("Save")) {
+                        Task {
+                            do { try await lock.setPIN(pin, confirmation: confirm); dismiss() }
+                            catch { problem = tr("Choose a 4 to 6 digit PIN that is not repeated or sequential, and type it twice.") }
+                        }
+                    }
+                }
+            }
+        }
     }
 }

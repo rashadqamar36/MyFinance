@@ -11,6 +11,16 @@
         }
       }
     },
+    "Account name": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ کا نام"
+          }
+        }
+      }
+    },
     "Accounts": {
       "localizations": {
         "ur": {
@@ -27,6 +37,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "آپ کے شامل کردہ اکاؤنٹس اپنے بیلنس کے ساتھ یہاں نظر آئیں گے۔"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شامل کریں"
+          }
+        }
+      }
+    },
+    "Add Bank Accounts": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بینک اکاؤنٹس شامل کریں"
+          }
+        }
+      }
+    },
+    "Add Credit Cards": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کریڈٹ کارڈز شامل کریں"
           }
         }
       }
@@ -61,6 +101,76 @@
         }
       }
     },
+    "After 1 minute": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 منٹ بعد"
+          }
+        }
+      }
+    },
+    "After 15 minutes": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "15 منٹ بعد"
+          }
+        }
+      }
+    },
+    "After 30 seconds": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 سیکنڈ بعد"
+          }
+        }
+      }
+    },
+    "After 5 minutes": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 منٹ بعد"
+          }
+        }
+      }
+    },
+    "All accounts have an opening balance.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمام اکاؤنٹس کا ابتدائی بیلنس درج ہے۔"
+          }
+        }
+      }
+    },
+    "Allow notifications": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اطلاعات کی اجازت دیں"
+          }
+        }
+      }
+    },
+    "Amount currently owed": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اس وقت واجب الادا رقم"
+          }
+        }
+      }
+    },
     "Amount style": {
       "localizations": {
         "ur": {
@@ -71,12 +181,32 @@
         }
       }
     },
+    "Auto-Lock": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خودکار لاک"
+          }
+        }
+      }
+    },
     "Automatic": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "خودکار"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "واپس"
           }
         }
       }
@@ -111,12 +241,42 @@
         }
       }
     },
+    "Bank name": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بینک کا نام"
+          }
+        }
+      }
+    },
+    "Biometric unlock is not available on this device.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اس آلے پر بایومیٹرک لاک دستیاب نہیں۔"
+          }
+        }
+      }
+    },
     "Budgets": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "بجٹ"
+          }
+        }
+      }
+    },
+    "Budgets are set up in the Budgets section, which arrives in development phase 5. Skip this step for now; you can set budgets later.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بجٹ، بجٹ کے حصے میں بنائے جاتے ہیں جو ترقیاتی مرحلہ 5 میں آئے گا۔ فی الحال یہ مرحلہ چھوڑ دیں، آپ بعد میں بجٹ بنا سکتے ہیں۔"
           }
         }
       }
@@ -131,12 +291,92 @@
         }
       }
     },
+    "Cancel": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منسوخ کریں"
+          }
+        }
+      }
+    },
     "Cash & Wallets": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "نقد اور والٹس"
+          }
+        }
+      }
+    },
+    "Cash Balance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نقد بیلنس"
+          }
+        }
+      }
+    },
+    "Cash in Hand": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ہاتھ میں نقد"
+          }
+        }
+      }
+    },
+    "Categories": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زمرے"
+          }
+        }
+      }
+    },
+    "Change PIN": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پن تبدیل کریں"
+          }
+        }
+      }
+    },
+    "Change biometric unlock": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بایومیٹرک لاک تبدیل کریں"
+          }
+        }
+      }
+    },
+    "Choose a 4 to 6 digit PIN that is not repeated or sequential, and type it twice.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 سے 6 ہندسوں کا ایسا پن چنیں جو دہرایا ہوا یا ترتیب وار نہ ہو، اور اسے دو بار لکھیں۔"
+          }
+        }
+      }
+    },
+    "Choose a 4 to 6 digit PIN. It protects your financial records and is stored only as a salted hash on this device.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 سے 6 ہندسوں کا پن چنیں۔ یہ آپ کے مالی ریکارڈ کی حفاظت کرتا ہے اور صرف اس آلے پر محفوظ ہیش کی صورت میں رکھا جاتا ہے۔"
           }
         }
       }
@@ -157,6 +397,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "مختصر"
+          }
+        }
+      }
+    },
+    "Confirm PIN": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پن کی تصدیق کریں"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جاری رکھیں"
+          }
+        }
+      }
+    },
+    "Create PIN": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پن بنائیں"
+          }
+        }
+      }
+    },
+    "Credit Card": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کریڈٹ کارڈ"
           }
         }
       }
@@ -201,12 +481,42 @@
         }
       }
     },
+    "Current Bank Account": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کرنٹ بینک اکاؤنٹ"
+          }
+        }
+      }
+    },
+    "Current balance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "موجودہ بیلنس"
+          }
+        }
+      }
+    },
     "Custom Date Range": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "اپنی مرضی کی تاریخیں"
+          }
+        }
+      }
+    },
+    "Customize Dashboard": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڈیش بورڈ ترتیب دیں"
           }
         }
       }
@@ -261,12 +571,32 @@
         }
       }
     },
+    "Default dashboard period": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڈیش بورڈ کی طے شدہ مدت"
+          }
+        }
+      }
+    },
     "Digit grouping": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "ہندسوں کی گروپ بندی"
+          }
+        }
+      }
+    },
+    "Digital Wallet": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڈیجیٹل والٹ"
           }
         }
       }
@@ -291,6 +621,66 @@
         }
       }
     },
+    "Enable": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فعال کریں"
+          }
+        }
+      }
+    },
+    "Enable Face ID": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فیس آئی ڈی فعال کریں"
+          }
+        }
+      }
+    },
+    "Enable biometric unlock": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بایومیٹرک لاک فعال کریں"
+          }
+        }
+      }
+    },
+    "Enter the amount as a number, for example 25,000.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم ہندسوں میں لکھیں، مثلاً 25,000۔"
+          }
+        }
+      }
+    },
+    "Enter what each account holds today. Opening balances are not counted as income.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ہر اکاؤنٹ میں آج موجود رقم درج کریں۔ ابتدائی بیلنس آمدنی میں شمار نہیں ہوتا۔"
+          }
+        }
+      }
+    },
+    "Enter your PIN": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اپنا پن درج کریں"
+          }
+        }
+      }
+    },
     "Entertainment": {
       "localizations": {
         "ur": {
@@ -311,6 +701,16 @@
         }
       }
     },
+    "Face ID": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فیس آئی ڈی"
+          }
+        }
+      }
+    },
     "Financial Calendar": {
       "localizations": {
         "ur": {
@@ -321,12 +721,42 @@
         }
       }
     },
+    "Financial Preferences": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مالی ترجیحات"
+          }
+        }
+      }
+    },
     "Financial Year": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "مالی سال"
+          }
+        }
+      }
+    },
+    "Financial year starts in": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مالی سال کا آغاز"
+          }
+        }
+      }
+    },
+    "Finish": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مکمل کریں"
           }
         }
       }
@@ -371,6 +801,16 @@
         }
       }
     },
+    "Hide app in the app switcher": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایپ سوئچر میں ایپ چھپائیں"
+          }
+        }
+      }
+    },
     "Hide balances and amounts": {
       "localizations": {
         "ur": {
@@ -387,6 +827,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "گھریلو اخراجات"
+          }
+        }
+      }
+    },
+    "Immediately": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فوراً"
           }
         }
       }
@@ -551,6 +1001,16 @@
         }
       }
     },
+    "Lock Now": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابھی لاک کریں"
+          }
+        }
+      }
+    },
     "Medical": {
       "localizations": {
         "ur": {
@@ -571,6 +1031,36 @@
         }
       }
     },
+    "Money Borrowed": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لیا گیا قرض"
+          }
+        }
+      }
+    },
+    "Money Lent": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دیا گیا قرض"
+          }
+        }
+      }
+    },
+    "Monthly Budgets": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماہانہ بجٹ"
+          }
+        }
+      }
+    },
     "More": {
       "localizations": {
         "ur": {
@@ -581,12 +1071,52 @@
         }
       }
     },
+    "More dashboard customization arrives in development phase 6.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڈیش بورڈ کی مزید ترتیب ترقیاتی مرحلہ 6 میں آئے گی۔"
+          }
+        }
+      }
+    },
+    "MyFinance can remind you about card due dates, loan installments and recurring payments. Choose which reminders you want in Settings.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مائی فنانس آپ کو کارڈ کی آخری تاریخوں، قرض کی اقساط اور باقاعدہ ادائیگیوں کی یاد دہانی کرا سکتا ہے۔ ترتیبات میں منتخب کریں کہ کون سی یاد دہانیاں چاہییں۔"
+          }
+        }
+      }
+    },
+    "Name, e.g. Wallet cash": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نام، مثلاً بٹوے کی نقدی"
+          }
+        }
+      }
+    },
     "Net Worth": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "خالص مالیت"
+          }
+        }
+      }
+    },
+    "New PIN": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نیا پن"
           }
         }
       }
@@ -607,6 +1137,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ابھی کوئی لین دین نہیں"
+          }
+        }
+      }
+    },
+    "Notifications": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اطلاعات"
           }
         }
       }
@@ -641,6 +1181,26 @@
         }
       }
     },
+    "Opening Balances": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابتدائی بیلنس"
+          }
+        }
+      }
+    },
+    "Other Custom Account": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دیگر اکاؤنٹ"
+          }
+        }
+      }
+    },
     "Other Expenses": {
       "localizations": {
         "ur": {
@@ -661,6 +1221,26 @@
         }
       }
     },
+    "Other Liability": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دیگر واجبات"
+          }
+        }
+      }
+    },
+    "PIN": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پن"
+          }
+        }
+      }
+    },
     "Period": {
       "localizations": {
         "ur": {
@@ -677,6 +1257,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ذاتی"
+          }
+        }
+      }
+    },
+    "Personal Profile": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذاتی پروفائل"
           }
         }
       }
@@ -771,6 +1361,36 @@
         }
       }
     },
+    "Save": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محفوظ کریں"
+          }
+        }
+      }
+    },
+    "Save and continue": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محفوظ کر کے جاری رکھیں"
+          }
+        }
+      }
+    },
+    "Savings Bank Account": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سیونگز بینک اکاؤنٹ"
+          }
+        }
+      }
+    },
     "Savings Contribution": {
       "localizations": {
         "ur": {
@@ -791,12 +1411,32 @@
         }
       }
     },
+    "Saving…": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محفوظ ہو رہا ہے…"
+          }
+        }
+      }
+    },
     "Scheduled for development phase %d.": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "یہ حصہ ترقیاتی مرحلہ %d میں بنے گا۔"
+          }
+        }
+      }
+    },
+    "Security": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سیکیورٹی"
           }
         }
       }
@@ -817,6 +1457,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "خریداری"
+          }
+        }
+      }
+    },
+    "Skip": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چھوڑیں"
           }
         }
       }
@@ -861,6 +1511,46 @@
         }
       }
     },
+    "Step %d of %d": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرحلہ %d از %d"
+          }
+        }
+      }
+    },
+    "Tap to reveal for": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دکھانے کا دورانیہ"
+          }
+        }
+      }
+    },
+    "The PIN must be 4 to 6 digits.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پن 4 سے 6 ہندسوں کا ہونا چاہیے۔"
+          }
+        }
+      }
+    },
+    "The two PINs do not match.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دونوں پن ایک جیسے نہیں۔"
+          }
+        }
+      }
+    },
     "Theme": {
       "localizations": {
         "ur": {
@@ -891,6 +1581,16 @@
         }
       }
     },
+    "This PIN is too easy to guess. Avoid repeated or sequential digits.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یہ پن آسانی سے اندازہ ہو سکتا ہے۔ دہرائے ہوئے یا ترتیب وار ہندسے استعمال نہ کریں۔"
+          }
+        }
+      }
+    },
     "This Week": {
       "localizations": {
         "ur": {
@@ -917,6 +1617,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "آج"
+          }
+        }
+      }
+    },
+    "Too many attempts. Try again in %d seconds.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بہت زیادہ کوششیں۔ %d سیکنڈ بعد دوبارہ کوشش کریں۔"
           }
         }
       }
@@ -1001,6 +1711,66 @@
         }
       }
     },
+    "Turn off categories you will not use. You can add your own categories later.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جو زمرے استعمال نہیں کریں گے انہیں بند کر دیں۔ آپ بعد میں اپنے زمرے شامل کر سکتے ہیں۔"
+          }
+        }
+      }
+    },
+    "Type": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قسم"
+          }
+        }
+      }
+    },
+    "Unlock": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کھولیں"
+          }
+        }
+      }
+    },
+    "Unlock MyFinance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مائی فنانس کھولیں"
+          }
+        }
+      }
+    },
+    "Unlock MyFinance with Face ID or Touch ID. Your PIN always works as a fallback.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مائی فنانس کو فیس آئی ڈی یا ٹچ آئی ڈی سے کھولیں۔ آپ کا پن ہمیشہ متبادل کے طور پر کام کرے گا۔"
+          }
+        }
+      }
+    },
+    "Use digits 0 to 9 only.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صرف 0 سے 9 تک کے ہندسے استعمال کریں۔"
+          }
+        }
+      }
+    },
     "Use the + button to record income, expenses and transfers.": {
       "localizations": {
         "ur": {
@@ -1031,12 +1801,52 @@
         }
       }
     },
+    "Wrong PIN.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غلط پن۔"
+          }
+        }
+      }
+    },
+    "Wrong PIN. %d attempts left before a timeout.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غلط پن۔ وقفے سے پہلے %d کوششیں باقی ہیں۔"
+          }
+        }
+      }
+    },
     "Your Money. Your Control.": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "آپ کا پیسہ، آپ کا اختیار۔"
+          }
+        }
+      }
+    },
+    "Your name": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کا نام"
+          }
+        }
+      }
+    },
+    "iOS does not allow apps to block screenshots. MyFinance hides your data in the app switcher and when amounts are hidden.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS ایپس کو اسکرین شاٹ روکنے کی اجازت نہیں دیتا۔ مائی فنانس ایپ سوئچر میں اور رقوم چھپانے پر آپ کا ڈیٹا چھپا دیتا ہے۔"
           }
         }
       }

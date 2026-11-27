@@ -30,6 +30,11 @@ final class AppSettings {
     /// Privacy mode: hide amounts behind asterisks until temporarily revealed.
     var hidesAmounts: Bool { didSet { defaults.set(hidesAmounts, forKey: "hidesAmounts") } }
     var hasCompletedOnboarding: Bool { didSet { defaults.set(hasCompletedOnboarding, forKey: "hasCompletedOnboarding") } }
+    /// Welcome screen dismissed; the setup wizard is next.
+    var hasSeenWelcome: Bool { didSet { defaults.set(hasSeenWelcome, forKey: "hasSeenWelcome") } }
+    var profileName: String { didSet { defaults.set(profileName, forKey: "profileName") } }
+    var privacy: PrivacyOptions { didSet { saveCodable(privacy, "privacy") } }
+    var wizard: SetupWizardState { didSet { saveCodable(wizard, "wizard") } }
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
@@ -40,6 +45,10 @@ final class AppSettings {
         dashboardPeriod = Self.load(PeriodPreset.self, "dashboardPeriod", defaults) ?? .thisMonth
         hidesAmounts = defaults.bool(forKey: "hidesAmounts")
         hasCompletedOnboarding = defaults.bool(forKey: "hasCompletedOnboarding")
+        hasSeenWelcome = defaults.bool(forKey: "hasSeenWelcome")
+        profileName = defaults.string(forKey: "profileName") ?? ""
+        privacy = Self.load(PrivacyOptions.self, "privacy", defaults) ?? PrivacyOptions()
+        wizard = Self.load(SetupWizardState.self, "wizard", defaults) ?? SetupWizardState()
     }
 
     var formatter: PKRFormatter {

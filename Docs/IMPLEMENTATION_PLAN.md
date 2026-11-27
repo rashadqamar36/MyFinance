@@ -10,6 +10,7 @@ _Your Money. Your Control._
 | Swift | Swift 6.1.3 for Linux, run through the official `swift:6.1-noble` Docker image | The platform-independent financial engine (`MyFinanceCore`) is built and unit-tested here for real |
 | SwiftUI, SwiftData, CloudKit, LocalAuthentication, WidgetKit, CryptoKit | Apple-only frameworks, not available on Linux | App-layer code is written and syntax-checked here, but must be compiled and tested in Xcode on a Mac |
 | Apple Developer account / signing | Not available here | Needed for device install, iCloud, App Groups, TestFlight (see §6) |
+| A Mac | The owner has no Mac | The app is compiled and tested on GitHub Actions macOS runners (`.github/workflows/ci.yml`); TestFlight uploads will also run there |
 
 **What this means in practice:** the financial engine (money, ledger, accounting rules, reports, periods) is verified by tests in every phase. The SwiftUI app is compiled for the first time when the project is opened in Xcode. Nothing will be described as “production-ready” until it compiles in Xcode and passes the full test suite there.
 
@@ -114,7 +115,7 @@ None outside Apple’s SDKs. Build tooling only: XcodeGen (generates the Xcode p
 | Phase | Scope | Status |
 |---|---|---|
 | 1 Foundation | Project structure, design system, database architecture, models, navigation, currency formatter, localization; plus the full ledger engine with tests for every Part 30 rule (built first, as the spec recommends) | **Done** — engine tested; app layer awaiting first Xcode build |
-| 2 Security & onboarding | PIN, Face ID, app lock, privacy mode, 12-step setup wizard | Next |
+| 2 Security & onboarding | PIN, Face ID, app lock, privacy mode, 12-step setup wizard | **Done** — engine tested; app layer awaiting first Mac build |
 | 3 Accounts & transactions | Account CRUD, opening balances, Smart Quick Entry with calculator, confirmation screen, history, search and filters, attachments | |
 | 4 Credit cards | Card details, limits, statements, installment plans (flat and reducing balance), early settlement, reminders | |
 | 5 Financial management | Categories, budgets with rollover and thresholds, loans and lending, savings goals, recurring reminders | |

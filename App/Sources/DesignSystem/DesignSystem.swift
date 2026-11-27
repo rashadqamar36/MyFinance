@@ -166,7 +166,8 @@ struct AmountText: View {
             .onTapGesture {
                 guard settings.hidesAmounts else { return }
                 revealed = true
-                Task { try? await Task.sleep(for: .seconds(5)); revealed = false }
+                let seconds = settings.privacy.revealSeconds
+                Task { try? await Task.sleep(for: .seconds(seconds)); revealed = false }
             }
             .accessibilityLabel(hidden ? Text("Hidden amount") : Text(settings.formatter.string(from: money, style: .standard)))
     }
