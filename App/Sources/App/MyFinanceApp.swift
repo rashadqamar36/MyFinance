@@ -1,0 +1,94 @@
+import SwiftUI
+import SwiftData
+import MyFinanceCore
+
+@main
+struct MyFinanceApp: App {
+    @State private var settings = AppSettings()
+    private let container: ModelContainer
+    @State private var store: LedgerStore
+    @State private var loadError: String?
+
+    init() {
+        let container = Self.makeContainer()
+        self.container = container
+        _store = State(initialValue: LedgerStore(context: container.mainContext))
+    }
+
+    var body: some Scene {
+        WindowGroup {
+            Group {
+                if let loadError {
+                    // Never silently start with an empty database if the real one failed to open.
+                    EmptyStateView(systemImage: "exclamationmark.triangle", titleKey: "Database could not be opened",
+                                   messageKey: loadError)
+                } else if settings.hasCompletedOnboarding {
+                    RootView()
+                } else {
+                    WelcomeView()
+                }
+            }
+            .environment(settings)
+            .environment(store)
+            .environment(\.tr, Localizer(language: settings.language))
+            .environment(\.locale, settings.locale)
+            .environment(\.layoutDirection, settings.layoutDirection)
+            .preferredColorScheme(settings.theme.colorScheme)
+            .tint(DS.Palette.brand)
+            .task {
+                do { try store.load() } catch { loadError = error.localizedDescription }
+            }
+        }
+        .modelContainer(container)
+    }
+
+    /// Opens the local store with complete file protection: on iPhone and iPad the
+    /// database file is encrypted by the OS and unreadable while the device is locked.
+    /// iCloud sync is enabled in Phase 8 by switching `cloudKitDatabase` to `.private(...)`.
+    static func makeContainer() -> ModelContainer {
+        let schema = Schema(versionedSchema: SchemaV1.self)
+        let directory = URL.applicationSupportDirectory.appending(path: "MyFinance", directoryHint: .isDirectory)
+        do {
+            try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+            #if os(iOS)
+            try (directory as NSURL).setResourceValue(URLFileProtection.complete, forKey: .fileProtectionKey)
+            #endif
+            let config = ModelConfiguration("MyFinance", schema: schema, url: directory.appending(path: "MyFinance.store"),
+                                            cloudKitDatabase: .none)
+            return try ModelContainer(for: schema, migrationPlan: MyFinanceMigrationPlan.self, configurations: [config])
+        } catch {
+            // Opening the store is not optional for a finance app; crash loudly in
+            // development rather than run without the user's data.
+            fatalError("Could not open the MyFinance database: \(error)")
+        }
+    }
+}
+
+/// Welcome screen (Part 28). The setup wizard follows in Phase 2.
+struct WelcomeView: View {
+    @Environment(AppSettings.self) private var settings
+    @Environment(\.tr) private var tr
+
+    var body: some View {
+        VStack(spacing: DS.Spacing.xl) {
+            Spacer()
+            Image(systemName: "chart.line.uptrend.xyaxis.circle.fill")
+                .font(.system(size: 88))
+                .foregroundStyle(LinearGradient(colors: [DS.Palette.brand, DS.Palette.brandDeep], startPoint: .top, endPoint: .bottom))
+            Text("MyFinance").font(.largeTitle.bold())
+            Text(tr("Your Money. Your Control.")).font(.title3).foregroundStyle(DS.Palette.textSecondary)
+            Text(tr("Track income, expenses, accounts, cards, loans and savings in Pakistani Rupees. Your data stays on your devices."))
+                .multilineTextAlignment(.center)
+                .foregroundStyle(DS.Palette.textSecondary)
+                .padding(.horizontal, DS.Spacing.xl)
+            Spacer()
+            Button(tr("Start")) { settings.hasCompletedOnboarding = true }
+                .buttonStyle(PrimaryButtonStyle())
+                .padding(.horizontal, DS.Spacing.xl)
+                .accessibilityIdentifier("startButton")
+        }
+        .padding(.bottom, DS.Spacing.xxl)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(DS.Palette.background)
+    }
+}

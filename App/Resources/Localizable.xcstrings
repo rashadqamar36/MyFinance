@@ -1,0 +1,1046 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "About MyFinance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مائی فنانس کے بارے میں"
+          }
+        }
+      }
+    },
+    "Accounts": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹس"
+          }
+        }
+      }
+    },
+    "Accounts you add will appear here with their balances.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کے شامل کردہ اکاؤنٹس اپنے بیلنس کے ساتھ یہاں نظر آئیں گے۔"
+          }
+        }
+      }
+    },
+    "Add Expense": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خرچ شامل کریں"
+          }
+        }
+      }
+    },
+    "Add Income": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آمدنی شامل کریں"
+          }
+        }
+      }
+    },
+    "Add your bank, cash and card accounts to see your real balances here.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اپنے اصل بیلنس یہاں دیکھنے کے لیے اپنے بینک، نقد اور کارڈ اکاؤنٹس شامل کریں۔"
+          }
+        }
+      }
+    },
+    "Amount style": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم کا انداز"
+          }
+        }
+      }
+    },
+    "Automatic": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خودکار"
+          }
+        }
+      }
+    },
+    "Backup & Restore": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بیک اپ اور بحالی"
+          }
+        }
+      }
+    },
+    "Bank Accounts": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بینک اکاؤنٹس"
+          }
+        }
+      }
+    },
+    "Bank Charges & Fees": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بینک چارجز اور فیس"
+          }
+        }
+      }
+    },
+    "Budgets": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بجٹ"
+          }
+        }
+      }
+    },
+    "Business Income": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کاروباری آمدنی"
+          }
+        }
+      }
+    },
+    "Cash & Wallets": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نقد اور والٹس"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بند کریں"
+          }
+        }
+      }
+    },
+    "Compact": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مختصر"
+          }
+        }
+      }
+    },
+    "Credit Card Payment": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کریڈٹ کارڈ کی ادائیگی"
+          }
+        }
+      }
+    },
+    "Credit Card Purchase": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کریڈٹ کارڈ سے خریداری"
+          }
+        }
+      }
+    },
+    "Credit Cards": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کریڈٹ کارڈز"
+          }
+        }
+      }
+    },
+    "Credit card outstanding": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کریڈٹ کارڈ کی واجب الادا رقم"
+          }
+        }
+      }
+    },
+    "Custom Date Range": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اپنی مرضی کی تاریخیں"
+          }
+        }
+      }
+    },
+    "Dark": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڈارک"
+          }
+        }
+      }
+    },
+    "Dashboard": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڈیش بورڈ"
+          }
+        }
+      }
+    },
+    "Data Management": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڈیٹا کا انتظام"
+          }
+        }
+      }
+    },
+    "Database could not be opened": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڈیٹا بیس نہیں کھل سکا"
+          }
+        }
+      }
+    },
+    "Decimal places": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اعشاری مقامات"
+          }
+        }
+      }
+    },
+    "Digit grouping": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ہندسوں کی گروپ بندی"
+          }
+        }
+      }
+    },
+    "Education": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعلیم"
+          }
+        }
+      }
+    },
+    "Electricity": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بجلی"
+          }
+        }
+      }
+    },
+    "Entertainment": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفریح"
+          }
+        }
+      }
+    },
+    "Expense": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خرچ"
+          }
+        }
+      }
+    },
+    "Financial Calendar": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مالیاتی کیلنڈر"
+          }
+        }
+      }
+    },
+    "Financial Year": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مالی سال"
+          }
+        }
+      }
+    },
+    "Fuel": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پیٹرول"
+          }
+        }
+      }
+    },
+    "Gas": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گیس"
+          }
+        }
+      }
+    },
+    "Groceries": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "راشن"
+          }
+        }
+      }
+    },
+    "Hidden amount": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پوشیدہ رقم"
+          }
+        }
+      }
+    },
+    "Hide balances and amounts": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بیلنس اور رقوم چھپائیں"
+          }
+        }
+      }
+    },
+    "Household": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گھریلو اخراجات"
+          }
+        }
+      }
+    },
+    "Income": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آمدنی"
+          }
+        }
+      }
+    },
+    "Installment Payment": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قسط کی ادائیگی"
+          }
+        }
+      }
+    },
+    "Interest Paid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ادا شدہ سود"
+          }
+        }
+      }
+    },
+    "Interest Received": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وصول شدہ سود"
+          }
+        }
+      }
+    },
+    "Internal Transfer": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اندرونی منتقلی"
+          }
+        }
+      }
+    },
+    "Internet": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انٹرنیٹ"
+          }
+        }
+      }
+    },
+    "Investment Income": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سرمایہ کاری کی آمدنی"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زبان"
+          }
+        }
+      }
+    },
+    "Last Financial Year": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گزشتہ مالی سال"
+          }
+        }
+      }
+    },
+    "Last Month": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گزشتہ مہینہ"
+          }
+        }
+      }
+    },
+    "Last Year": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گزشتہ سال"
+          }
+        }
+      }
+    },
+    "Light": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لائٹ"
+          }
+        }
+      }
+    },
+    "Loan Given": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دیا گیا قرض"
+          }
+        }
+      }
+    },
+    "Loan Received": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لیا گیا قرض"
+          }
+        }
+      }
+    },
+    "Loan Repayment": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قرض کی واپسی"
+          }
+        }
+      }
+    },
+    "Loans & Lending": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قرض اور ادھار"
+          }
+        }
+      }
+    },
+    "Medical": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "علاج"
+          }
+        }
+      }
+    },
+    "Mobile": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "موبائل"
+          }
+        }
+      }
+    },
+    "More": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مزید"
+          }
+        }
+      }
+    },
+    "Net Worth": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خالص مالیت"
+          }
+        }
+      }
+    },
+    "No accounts yet": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابھی کوئی اکاؤنٹ نہیں"
+          }
+        }
+      }
+    },
+    "No transactions yet": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابھی کوئی لین دین نہیں"
+          }
+        }
+      }
+    },
+    "Number Formatting": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نمبر فارمیٹنگ"
+          }
+        }
+      }
+    },
+    "Opening Balance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابتدائی بیلنس"
+          }
+        }
+      }
+    },
+    "Opening Balance Equity": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابتدائی بیلنس"
+          }
+        }
+      }
+    },
+    "Other Expenses": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دیگر اخراجات"
+          }
+        }
+      }
+    },
+    "Other Income": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دیگر آمدنی"
+          }
+        }
+      }
+    },
+    "Period": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مدت"
+          }
+        }
+      }
+    },
+    "Personal": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذاتی"
+          }
+        }
+      }
+    },
+    "Preview": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پیش نظارہ"
+          }
+        }
+      }
+    },
+    "Privacy Mode": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پرائیویسی موڈ"
+          }
+        }
+      }
+    },
+    "Quick Add": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فوری اندراج"
+          }
+        }
+      }
+    },
+    "Recurring Transactions": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بار بار ہونے والے لین دین"
+          }
+        }
+      }
+    },
+    "Refund": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم کی واپسی"
+          }
+        }
+      }
+    },
+    "Rental Income": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کرایے کی آمدنی"
+          }
+        }
+      }
+    },
+    "Reports": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رپورٹس"
+          }
+        }
+      }
+    },
+    "Restaurants": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ریستوران"
+          }
+        }
+      }
+    },
+    "Salary": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تنخواہ"
+          }
+        }
+      }
+    },
+    "Savings Contribution": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بچت میں رقم"
+          }
+        }
+      }
+    },
+    "Savings Goals": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بچت کے اہداف"
+          }
+        }
+      }
+    },
+    "Scheduled for development phase %d.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یہ حصہ ترقیاتی مرحلہ %d میں بنے گا۔"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ترتیبات"
+          }
+        }
+      }
+    },
+    "Shopping": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خریداری"
+          }
+        }
+      }
+    },
+    "Standard": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معیاری"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شروع کریں"
+          }
+        }
+      }
+    },
+    "Start day": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آغاز کا دن"
+          }
+        }
+      }
+    },
+    "Starts in": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آغاز کا مہینہ"
+          }
+        }
+      }
+    },
+    "Theme": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تھیم"
+          }
+        }
+      }
+    },
+    "This Financial Year": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رواں مالی سال"
+          }
+        }
+      }
+    },
+    "This Month": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اس مہینے"
+          }
+        }
+      }
+    },
+    "This Week": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اس ہفتے"
+          }
+        }
+      }
+    },
+    "This Year": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اس سال"
+          }
+        }
+      }
+    },
+    "Today": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آج"
+          }
+        }
+      }
+    },
+    "Total available balance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کل دستیاب بیلنس"
+          }
+        }
+      }
+    },
+    "Total expenses": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کل اخراجات"
+          }
+        }
+      }
+    },
+    "Total income": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کل آمدنی"
+          }
+        }
+      }
+    },
+    "Track income, expenses, accounts, cards, loans and savings in Pakistani Rupees. Your data stays on your devices.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اپنی آمدنی، اخراجات، اکاؤنٹس، کارڈز، قرضوں اور بچت کا حساب پاکستانی روپے میں رکھیں۔ آپ کا ڈیٹا آپ کے آلات پر ہی رہتا ہے۔"
+          }
+        }
+      }
+    },
+    "Transactions": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لین دین"
+          }
+        }
+      }
+    },
+    "Transfer Money": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم منتقل کریں"
+          }
+        }
+      }
+    },
+    "Transportation": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آمد و رفت"
+          }
+        }
+      }
+    },
+    "Travel": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سفر"
+          }
+        }
+      }
+    },
+    "Use the + button to record income, expenses and transfers.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آمدنی، اخراجات اور منتقلی درج کرنے کے لیے + بٹن استعمال کریں۔"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ورژن"
+          }
+        }
+      }
+    },
+    "Water": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پانی"
+          }
+        }
+      }
+    },
+    "Your Money. Your Control.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کا پیسہ، آپ کا اختیار۔"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
