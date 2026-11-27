@@ -1,5 +1,6 @@
 import XCTest
 import SwiftData
+import UniformTypeIdentifiers
 import MyFinanceCore
 @testable import MyFinance
 
@@ -7,7 +8,7 @@ import MyFinanceCore
 @MainActor
 final class LedgerStoreTests: XCTestCase {
     func makeStore() throws -> (LedgerStore, ModelContainer) {
-        let schema = Schema(versionedSchema: SchemaV1.self)
+        let schema = Schema(versionedSchema: SchemaV2.self)
         let config = ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)
         let container = try ModelContainer(for: schema, migrationPlan: MyFinanceMigrationPlan.self, configurations: [config])
         let store = LedgerStore(context: container.mainContext)
@@ -57,5 +58,36 @@ final class LedgerStoreTests: XCTestCase {
         let bad = LedgerTransaction(kind: .expense, date: Date(), postings: [.debit(DefaultChart.bankFeesID, Money(rupees: 1))])
         XCTAssertThrowsError(try store.post(bad))
         XCTAssertEqual(try container.mainContext.fetchCount(FetchDescriptor<TransactionRecord>()), before)
+    }
+
+    /// Database migration: a store created with schema V1 opens under V2 with its data intact.
+    func testMigrationFromV1ToV2KeepsData() throws {
+        let url = FileManager.default.temporaryDirectory.appending(path: "migration-\(UUID().uuidString).store")
+        let bankID = UUID()
+        do {
+            let v1 = Schema(versionedSchema: SchemaV1.self)
+            let container = try ModelContainer(for: v1, configurations: [ModelConfiguration(schema: v1, url: url)])
+            container.mainContext.insert(AccountRecord(id: bankID, name: "HBL", kindRaw: "currentBank"))
+            try container.mainContext.save()
+        }
+        let v2 = Schema(versionedSchema: SchemaV2.self)
+        let migrated = try ModelContainer(for: v2, migrationPlan: MyFinanceMigrationPlan.self,
+                                          configurations: [ModelConfiguration(schema: v2, url: url)])
+        let accounts = try migrated.mainContext.fetch(FetchDescriptor<AccountRecord>())
+        XCTAssertEqual(accounts.map(\.id), [bankID])
+        XCTAssertEqual(try migrated.mainContext.fetchCount(FetchDescriptor<AttachmentRecord>()), 0)
+    }
+
+    func testAttachmentAddAndRemove() throws {
+        let (store, _) = try makeStore()
+        let root = FileManager.default.temporaryDirectory.appending(path: "att-\(UUID().uuidString)")
+        let attachments = AttachmentStore(context: store.modelContext, root: root)
+        let txID = UUID()
+        let record = try attachments.add(data: Data([0xFF, 0xD8, 0xFF]), type: .jpeg, originalName: "receipt.jpg", to: txID)
+        XCTAssertTrue(FileManager.default.fileExists(atPath: attachments.url(for: record).path))
+        XCTAssertEqual(attachments.attachments(for: txID).count, 1)
+        XCTAssertThrowsError(try attachments.add(data: Data(), type: .plainText, originalName: "x.txt", to: txID))
+        try attachments.remove(record)
+        XCTAssertFalse(FileManager.default.fileExists(atPath: attachments.url(for: record).path))
     }
 }

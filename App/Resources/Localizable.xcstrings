@@ -1,6 +1,26 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "%d results": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d نتائج"
+          }
+        }
+      }
+    },
+    "A refund cannot be larger than the original expense.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "واپسی کی رقم اصل خرچ سے زیادہ نہیں ہو سکتی۔"
+          }
+        }
+      }
+    },
     "About MyFinance": {
       "localizations": {
         "ur": {
@@ -11,12 +31,42 @@
         }
       }
     },
+    "Account": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ"
+          }
+        }
+      }
+    },
+    "Account description": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ کی تفصیل"
+          }
+        }
+      }
+    },
     "Account name": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "اکاؤنٹ کا نام"
+          }
+        }
+      }
+    },
+    "Accounting effect": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حساب پر اثر"
           }
         }
       }
@@ -41,12 +91,32 @@
         }
       }
     },
+    "Actual bank balance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بینک کا اصل بیلنس"
+          }
+        }
+      }
+    },
     "Add": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "شامل کریں"
+          }
+        }
+      }
+    },
+    "Add Account": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ شامل کریں"
           }
         }
       }
@@ -87,6 +157,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "آمدنی شامل کریں"
+          }
+        }
+      }
+    },
+    "Add PDF or file": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پی ڈی ایف یا فائل شامل کریں"
+          }
+        }
+      }
+    },
+    "Add an account first in the Accounts tab.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پہلے اکاؤنٹس ٹیب میں ایک اکاؤنٹ شامل کریں۔"
+          }
+        }
+      }
+    },
+    "Add photo": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصویر شامل کریں"
+          }
+        }
+      }
+    },
+    "Add split line": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقسیم کی لائن شامل کریں"
           }
         }
       }
@@ -161,6 +271,16 @@
         }
       }
     },
+    "Amount": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم"
+          }
+        }
+      }
+    },
     "Amount currently owed": {
       "localizations": {
         "ur": {
@@ -171,12 +291,92 @@
         }
       }
     },
+    "Amount owed": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "واجب الادا رقم"
+          }
+        }
+      }
+    },
+    "Amount owed on your statement": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسٹیٹمنٹ پر واجب الادا رقم"
+          }
+        }
+      }
+    },
     "Amount style": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "رقم کا انداز"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ظاہری شکل"
+          }
+        }
+      }
+    },
+    "Archive": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آرکائیو کریں"
+          }
+        }
+      }
+    },
+    "Archive account": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ آرکائیو کریں"
+          }
+        }
+      }
+    },
+    "Archived": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آرکائیو شدہ"
+          }
+        }
+      }
+    },
+    "As of": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بتاریخ"
+          }
+        }
+      }
+    },
+    "Attachments": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منسلکات"
           }
         }
       }
@@ -221,6 +421,26 @@
         }
       }
     },
+    "Balance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بیلنس"
+          }
+        }
+      }
+    },
+    "Balance history": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بیلنس کی تاریخ"
+          }
+        }
+      }
+    },
     "Bank Accounts": {
       "localizations": {
         "ur": {
@@ -257,6 +477,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "اس آلے پر بایومیٹرک لاک دستیاب نہیں۔"
+          }
+        }
+      }
+    },
+    "Borrowed from": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جس سے قرض لیا"
           }
         }
       }
@@ -301,6 +531,16 @@
         }
       }
     },
+    "Card being paid": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جس کارڈ کی ادائیگی"
+          }
+        }
+      }
+    },
     "Cash & Wallets": {
       "localizations": {
         "ur": {
@@ -341,6 +581,16 @@
         }
       }
     },
+    "Category": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زمرہ"
+          }
+        }
+      }
+    },
     "Change PIN": {
       "localizations": {
         "ur": {
@@ -357,6 +607,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "بایومیٹرک لاک تبدیل کریں"
+          }
+        }
+      }
+    },
+    "Choose": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتخب کریں"
           }
         }
       }
@@ -381,12 +641,72 @@
         }
       }
     },
+    "Choose a category.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زمرہ منتخب کریں۔"
+          }
+        }
+      }
+    },
+    "Choose an account.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ منتخب کریں۔"
+          }
+        }
+      }
+    },
+    "Choose the second account.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دوسرا اکاؤنٹ منتخب کریں۔"
+          }
+        }
+      }
+    },
+    "Choose two different accounts.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دو مختلف اکاؤنٹس منتخب کریں۔"
+          }
+        }
+      }
+    },
+    "Clear filters": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فلٹر ہٹائیں"
+          }
+        }
+      }
+    },
     "Close": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "بند کریں"
+          }
+        }
+      }
+    },
+    "Closing": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختتامی"
           }
         }
       }
@@ -401,12 +721,42 @@
         }
       }
     },
+    "Compare with the balance your bank shows. MyFinance never creates an adjustment automatically.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بینک کے دکھائے گئے بیلنس سے موازنہ کریں۔ مائی فنانس خود سے کبھی ایڈجسٹمنٹ نہیں بناتا۔"
+          }
+        }
+      }
+    },
     "Confirm PIN": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "پن کی تصدیق کریں"
+          }
+        }
+      }
+    },
+    "Confirm Transaction": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لین دین کی تصدیق"
+          }
+        }
+      }
+    },
+    "Confirm and Save": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدیق کر کے محفوظ کریں"
           }
         }
       }
@@ -427,6 +777,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "پن بنائیں"
+          }
+        }
+      }
+    },
+    "Created": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بنایا گیا"
           }
         }
       }
@@ -561,6 +921,36 @@
         }
       }
     },
+    "Date": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاریخ"
+          }
+        }
+      }
+    },
+    "Date and time": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاریخ اور وقت"
+          }
+        }
+      }
+    },
+    "Date range": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاریخوں کی حد"
+          }
+        }
+      }
+    },
     "Decimal places": {
       "localizations": {
         "ur": {
@@ -581,6 +971,56 @@
         }
       }
     },
+    "Delete permanently": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مستقل طور پر حذف کریں"
+          }
+        }
+      }
+    },
+    "Delete this transaction permanently? This cannot be undone.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کیا یہ لین دین مستقل طور پر حذف کریں؟ یہ واپس نہیں ہو سکے گا۔"
+          }
+        }
+      }
+    },
+    "Description": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفصیل"
+          }
+        }
+      }
+    },
+    "Details": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفصیلات"
+          }
+        }
+      }
+    },
+    "Difference": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فرق"
+          }
+        }
+      }
+    },
     "Digit grouping": {
       "localizations": {
         "ur": {
@@ -597,6 +1037,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "ڈیجیٹل والٹ"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ہو گیا"
+          }
+        }
+      }
+    },
+    "Edit": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ترمیم"
+          }
+        }
+      }
+    },
+    "Edit Account": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ میں ترمیم"
+          }
+        }
+      }
+    },
+    "Edit Transaction": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لین دین میں ترمیم"
           }
         }
       }
@@ -651,6 +1131,16 @@
         }
       }
     },
+    "Enter an amount.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم درج کریں۔"
+          }
+        }
+      }
+    },
     "Enter the amount as a number, for example 25,000.": {
       "localizations": {
         "ur": {
@@ -701,12 +1191,52 @@
         }
       }
     },
+    "Expenses": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اخراجات"
+          }
+        }
+      }
+    },
     "Face ID": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "فیس آئی ڈی"
+          }
+        }
+      }
+    },
+    "Fees": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فیس"
+          }
+        }
+      }
+    },
+    "Filter by date": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاریخ سے فلٹر کریں"
+          }
+        }
+      }
+    },
+    "Filters": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فلٹر"
           }
         }
       }
@@ -761,6 +1291,16 @@
         }
       }
     },
+    "From": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سے"
+          }
+        }
+      }
+    },
     "Fuel": {
       "localizations": {
         "ur": {
@@ -797,6 +1337,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "پوشیدہ رقم"
+          }
+        }
+      }
+    },
+    "Hidden while privacy mode is on.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پرائیویسی موڈ میں پوشیدہ۔"
           }
         }
       }
@@ -841,6 +1391,16 @@
         }
       }
     },
+    "In recycle bin": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ری سائیکل بن میں"
+          }
+        }
+      }
+    },
     "Income": {
       "localizations": {
         "ur": {
@@ -861,6 +1421,16 @@
         }
       }
     },
+    "Interest": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سود"
+          }
+        }
+      }
+    },
     "Interest Paid": {
       "localizations": {
         "ur": {
@@ -877,6 +1447,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "وصول شدہ سود"
+          }
+        }
+      }
+    },
+    "Interest and fees": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سود اور فیس"
+          }
+        }
+      }
+    },
+    "Interest and fees are recorded as income or expense. The principal only changes what is owed.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سود اور فیس آمدنی یا خرچ میں درج ہوتے ہیں۔ اصل رقم صرف واجب الادا رقم بدلتی ہے۔"
           }
         }
       }
@@ -951,6 +1541,16 @@
         }
       }
     },
+    "Lent to": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جسے قرض دیا"
+          }
+        }
+      }
+    },
     "Light": {
       "localizations": {
         "ur": {
@@ -1011,12 +1611,42 @@
         }
       }
     },
+    "Matches": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مطابق ہے"
+          }
+        }
+      }
+    },
+    "Maximum": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زیادہ سے زیادہ"
+          }
+        }
+      }
+    },
     "Medical": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "علاج"
+          }
+        }
+      }
+    },
+    "Minimum": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کم از کم"
           }
         }
       }
@@ -1081,6 +1711,16 @@
         }
       }
     },
+    "Move to recycle bin": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ری سائیکل بن میں ڈالیں"
+          }
+        }
+      }
+    },
     "MyFinance can remind you about card due dates, loan installments and recurring payments. Choose which reminders you want in Settings.": {
       "localizations": {
         "ur": {
@@ -1121,6 +1761,16 @@
         }
       }
     },
+    "New person's name": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نئے شخص کا نام"
+          }
+        }
+      }
+    },
     "No accounts yet": {
       "localizations": {
         "ur": {
@@ -1131,12 +1781,52 @@
         }
       }
     },
+    "No attachments": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کوئی منسلکہ نہیں"
+          }
+        }
+      }
+    },
     "No transactions yet": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "ابھی کوئی لین دین نہیں"
+          }
+        }
+      }
+    },
+    "Not enough history yet.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابھی کافی تاریخ موجود نہیں۔"
+          }
+        }
+      }
+    },
+    "Not yet allocated": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابھی تقسیم نہیں ہوئی"
+          }
+        }
+      }
+    },
+    "Notes": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوٹس"
           }
         }
       }
@@ -1157,6 +1847,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "نمبر فارمیٹنگ"
+          }
+        }
+      }
+    },
+    "Only photos and PDF documents can be attached.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صرف تصاویر اور پی ڈی ایف منسلک کی جا سکتی ہیں۔"
+          }
+        }
+      }
+    },
+    "Opening": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابتدائی"
           }
         }
       }
@@ -1187,6 +1897,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "ابتدائی بیلنس"
+          }
+        }
+      }
+    },
+    "Opening balance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابتدائی بیلنس"
+          }
+        }
+      }
+    },
+    "Opening balances are not counted as income.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابتدائی بیلنس آمدنی میں شمار نہیں ہوتا۔"
           }
         }
       }
@@ -1241,12 +1971,52 @@
         }
       }
     },
+    "Paid from": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جس سے ادائیگی"
+          }
+        }
+      }
+    },
+    "Paid towards": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جس کی ادائیگی"
+          }
+        }
+      }
+    },
+    "Payment method": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ادائیگی کا طریقہ"
+          }
+        }
+      }
+    },
     "Period": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "مدت"
+          }
+        }
+      }
+    },
+    "Person": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شخص"
           }
         }
       }
@@ -1281,6 +2051,16 @@
         }
       }
     },
+    "Principal": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اصل رقم"
+          }
+        }
+      }
+    },
     "Privacy Mode": {
       "localizations": {
         "ur": {
@@ -1291,12 +2071,52 @@
         }
       }
     },
+    "Processing / late fees": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پروسیسنگ / تاخیر فیس"
+          }
+        }
+      }
+    },
     "Quick Add": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "فوری اندراج"
+          }
+        }
+      }
+    },
+    "Received into": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جس میں وصول"
+          }
+        }
+      }
+    },
+    "Reconcile": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مطابقت"
+          }
+        }
+      }
+    },
+    "Recorded in MyFinance": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مائی فنانس میں درج"
           }
         }
       }
@@ -1321,6 +2141,16 @@
         }
       }
     },
+    "Remove": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ہٹائیں"
+          }
+        }
+      }
+    },
     "Rental Income": {
       "localizations": {
         "ur": {
@@ -1341,12 +2171,52 @@
         }
       }
     },
+    "Reset": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دوبارہ ترتیب"
+          }
+        }
+      }
+    },
     "Restaurants": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "ریستوران"
+          }
+        }
+      }
+    },
+    "Restore": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بحال کریں"
+          }
+        }
+      }
+    },
+    "Restore account": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ بحال کریں"
+          }
+        }
+      }
+    },
+    "Review": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جائزہ"
           }
         }
       }
@@ -1421,12 +2291,32 @@
         }
       }
     },
+    "Scan receipt": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رسید اسکین کریں"
+          }
+        }
+      }
+    },
     "Scheduled for development phase %d.": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "یہ حصہ ترقیاتی مرحلہ %d میں بنے گا۔"
+          }
+        }
+      }
+    },
+    "Search descriptions": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفصیل میں تلاش کریں"
           }
         }
       }
@@ -1461,12 +2351,42 @@
         }
       }
     },
+    "Show archived": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آرکائیو دکھائیں"
+          }
+        }
+      }
+    },
+    "Show archived transactions": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آرکائیو شدہ لین دین دکھائیں"
+          }
+        }
+      }
+    },
     "Skip": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "چھوڑیں"
+          }
+        }
+      }
+    },
+    "Split between categories": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زمروں میں تقسیم کریں"
           }
         }
       }
@@ -1511,12 +2431,52 @@
         }
       }
     },
+    "Statement": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسٹیٹمنٹ"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حیثیت"
+          }
+        }
+      }
+    },
     "Step %d of %d": {
       "localizations": {
         "ur": {
           "stringUnit": {
             "state": "translated",
             "value": "مرحلہ %d از %d"
+          }
+        }
+      }
+    },
+    "Tags": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ٹیگز"
+          }
+        }
+      }
+    },
+    "Tags, separated by commas": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ٹیگز، کوما سے الگ"
           }
         }
       }
@@ -1537,6 +2497,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "پن 4 سے 6 ہندسوں کا ہونا چاہیے۔"
+          }
+        }
+      }
+    },
+    "The file is larger than 25 MB.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فائل 25 ایم بی سے بڑی ہے۔"
+          }
+        }
+      }
+    },
+    "The split lines must add up to the total amount.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقسیم کی لائنوں کا مجموعہ کل رقم کے برابر ہونا چاہیے۔"
           }
         }
       }
@@ -1611,6 +2591,46 @@
         }
       }
     },
+    "This account is archived. Restore it to add transactions.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یہ اکاؤنٹ آرکائیو ہے۔ لین دین شامل کرنے کے لیے اسے بحال کریں۔"
+          }
+        }
+      }
+    },
+    "This transaction could not be saved.": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یہ لین دین محفوظ نہیں ہو سکا۔"
+          }
+        }
+      }
+    },
+    "Time": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وقت"
+          }
+        }
+      }
+    },
+    "To": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تک"
+          }
+        }
+      }
+    },
     "Today": {
       "localizations": {
         "ur": {
@@ -1627,6 +2647,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "بہت زیادہ کوششیں۔ %d سیکنڈ بعد دوبارہ کوشش کریں۔"
+          }
+        }
+      }
+    },
+    "Total": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کل"
           }
         }
       }
@@ -1671,6 +2701,16 @@
         }
       }
     },
+    "Transaction not found": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لین دین نہیں ملا"
+          }
+        }
+      }
+    },
     "Transactions": {
       "localizations": {
         "ur": {
@@ -1687,6 +2727,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "رقم منتقل کریں"
+          }
+        }
+      }
+    },
+    "Transfer to": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جس میں منتقلی"
           }
         }
       }
@@ -1727,6 +2777,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "قسم"
+          }
+        }
+      }
+    },
+    "Unarchive": {
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آرکائیو سے نکالیں"
           }
         }
       }

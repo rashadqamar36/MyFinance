@@ -69,7 +69,7 @@ struct MyFinanceApp: App {
     /// database file is encrypted by the OS and unreadable while the device is locked.
     /// iCloud sync is enabled in Phase 8 by switching `cloudKitDatabase` to `.private(...)`.
     static func makeContainer() -> ModelContainer {
-        let schema = Schema(versionedSchema: SchemaV1.self)
+        let schema = Schema(versionedSchema: SchemaV2.self)
         let directory = URL.applicationSupportDirectory.appending(path: "MyFinance", directoryHint: .isDirectory)
         do {
             try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)

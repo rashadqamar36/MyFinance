@@ -220,17 +220,8 @@ struct PhaseNoticeView: View {
 }
 
 struct QuickAddSheet: View {
-    @Environment(\.dismiss) private var dismiss
-    @Environment(\.tr) private var tr
     let action: QuickAddAction
-
-    var body: some View {
-        NavigationStack {
-            // Transaction entry with the confirmation screen is Phase 3.
-            PhaseNoticeView(titleKey: action.titleKey, phase: 3)
-                .toolbar { ToolbarItem(placement: .cancellationAction) { Button(tr("Close")) { dismiss() } } }
-        }
-    }
+    var body: some View { QuickEntryView(action: action) }
 }
 
 struct MoreView: View {

@@ -13,6 +13,8 @@ import MyFinanceCore
 @Observable
 final class LedgerStore {
     private let context: ModelContext
+    /// Exposed for companion stores (attachments) that share the same context.
+    var modelContext: ModelContext { context }
     private(set) var ledger = Ledger()
     private(set) var lastError: String?
 
@@ -94,6 +96,61 @@ final class LedgerStore {
         record.stateRaw = state.rawValue
         record.updatedAt = Date()
         try commit(working)
+    }
+
+    /// Permanently deletes a transaction from the recycle bin, with its attachments.
+    func purge(_ transactionID: UUID) throws {
+        var working = ledger
+        try working.purge(transactionID)
+        guard let record = try fetchTransaction(transactionID) else { throw LedgerError.transactionNotFound(transactionID) }
+        context.delete(record)
+        try AttachmentStore(context: context).removeAll(for: transactionID)
+        try commit(working)
+    }
+
+    // MARK: Account details
+
+    struct AccountDetails: Equatable {
+        var name: String
+        var bankName: String
+        var details: String
+        var colorHex: String
+        var iconName: String
+        var createdAt: Date
+    }
+
+    func details(of accountID: UUID) -> AccountDetails? {
+        guard let r = try? fetchAccount(accountID) else { return nil }
+        return AccountDetails(name: r.name, bankName: r.bankName, details: r.details, colorHex: r.colorHex,
+                              iconName: r.iconName, createdAt: r.createdAt)
+    }
+
+    func updateAccount(_ accountID: UUID, details: AccountDetails) throws {
+        guard var account = ledger.accounts[accountID], let record = try fetchAccount(accountID) else {
+            throw LedgerError.unknownAccount(accountID)
+        }
+        var working = ledger
+        account.name = details.name
+        try working.updateAccount(account)
+        record.name = details.name
+        record.bankName = details.bankName
+        record.details = details.details
+        record.colorHex = details.colorHex
+        record.iconName = details.iconName
+        record.updatedAt = Date()
+        try commit(working)
+    }
+
+    /// The opening balance entered when the account was created.
+    func openingBalance(of accountID: UUID) -> Money {
+        guard let tx = ledger.transactions.values.first(where: { $0.kind == .openingBalance && $0.affectsBalances && $0.postings.contains { $0.accountID == accountID } }),
+              let account = ledger.accounts[accountID] else { return .zero }
+        let raw = tx.postings.filter { $0.accountID == accountID }.map(\.amount).sum()
+        return account.accountClass.isDebitNormal ? raw : -raw
+    }
+
+    private func fetchAccount(_ id: UUID) throws -> AccountRecord? {
+        try context.fetch(FetchDescriptor<AccountRecord>(predicate: #Predicate { $0.id == id })).first
     }
 
     func setArchived(_ archived: Bool, accountID: UUID) throws {
