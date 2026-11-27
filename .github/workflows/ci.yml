@@ -24,5 +24,9 @@ jobs:
         run: |
           set -o pipefail
           xcodebuild test -project MyFinance.xcodeproj -scheme MyFinance \
-            -destination 'platform=macOS' CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO | tee mac-test.log | grep -E "error:|warning:|Test Case .* failed|Executed|TEST" || true
+            -destination 'platform=macOS' -resultBundlePath TestResults.xcresult \
+            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO | tee mac-test.log | grep -E "error:|Test [Cc]ase .* failed|Executed|TEST" || true
           grep -q "TEST SUCCEEDED" mac-test.log
+      - name: Show test failures
+        if: failure()
+        run: xcrun xcresulttool get test-results summary --path TestResults.xcresult || true
