@@ -26,7 +26,7 @@ Card management, credit limits, purchases, payments, statements, installment pla
 - Installment plans: a new-plan form with a live preview (monthly amount, total interest, total cost) and an option to record the purchase on the card. The plan page shows a schedule with paid, missed and upcoming markers, a **Pay installment N** button (prefilled with principal, interest and fees), an early-settlement estimate, and close or reopen.
 - Notifications: card due-date and installment reminders are rescheduled each time the app opens. Notifications never include amounts, because they show on the lock screen. They are capped to stay within iOS's limit of 64 pending notifications.
 - Database schema v3 adds card details and installment plans, with a lightweight V2→V3 migration.
-- Urdu for all new strings (389 strings in total).
+- Urdu for all new strings (392 strings in total).
 
 ## Tests
 
